@@ -107,5 +107,6 @@ window.SalesMap = function (el, opt) {
 
   const ro = new ResizeObserver(draw); ro.observe(el);
   draw();
-  if (reduce) cnt.hidden = true; else requestAnimationFrame(tick);
+  if (reduce || !opt.sources.some(s => s.leak)) cnt.hidden = true;
+  if (!reduce) requestAnimationFrame(tick);
 };
