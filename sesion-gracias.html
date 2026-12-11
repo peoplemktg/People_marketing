@@ -40,10 +40,17 @@
 </h1>
 <div class="video vid" id="video" hidden></div>
 <div class="cal" id="cal">
-<div><b>Agenda tu sesión de 60 minutos</b><span>Te llega la invitación a tu correo. Si no ves un horario que te sirva, escríbeme por WhatsApp.</span></div>
+<div><b>Agenda tu sesión de 60 minutos</b><span>En 60 minutos vas a ver tu negocio como nunca lo habías visto. Te llega la invitación a tu correo.</span></div>
 <a class="btn w" id="calbtn" href="#">Elegir horario <span class="arw"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
 </div>
 </div></main>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<div class="help">
+<div><b>¿Dudas o algo no te funcionó?</b><span>Escríbeme por WhatsApp y te respondo en horario laboral.</span></div>
+<a class="btn wa" href="https://wa.me/14702101952?text=Hola%20David%2C%20acabo%20de%20pagar%20mi%20Sesi%C3%B3n%20de%20Claridad%20y%20tengo%20una%20pregunta" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11 11 0 0 0 3.2 17.1L2 22l5-1.3A11 11 0 0 0 20.5 3.5Zm-8.4 16.8a9 9 0 0 1-4.6-1.3l-.3-.2-3 .8.8-2.9-.2-.3a9 9 0 1 1 7.3 3.9Zm5-6.7c-.3-.1-1.6-.8-1.9-.9s-.4-.1-.6.1-.7.9-.9 1.1-.3.2-.6.1a7.4 7.4 0 0 1-3.7-3.2c-.3-.5.3-.5.8-1.6.1-.2 0-.4 0-.5l-.9-2c-.2-.5-.5-.5-.6-.5h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-1 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3Z" fill="currentColor" stroke="none"/></svg>Escribir por WhatsApp</a>
+</div>
+</div></section>
 
 <section class="band prep" style="padding-top:0"><div class="wrap">
 <div class="head"><h2 class="disp">Llega con esto listo<span class="dot"></span></h2><p>Con esto aprovechamos los 60 minutos al máximo. Un aproximado sirve.</p></div>
@@ -65,21 +72,31 @@
 </ul>
 </div></footer>
 
+<div class="scrim" id="calm" role="dialog" aria-modal="true" aria-label="Elige tu horario"><div class="modal calmodal"><div class="mtop"><span class="pstep">Elige tu horario</span><button class="x" type="button" id="calx" aria-label="Cerrar"><svg class="ico" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></button></div><div id="calf"></div></div></div>
+
 <script src="js/ui.js"></script>
 <script>
 {
 /* ===== Configuración: cambia solo estos valores ===== */
 const CONFIG = {
   CALENDAR_URL: "https://calendar.app.google/R7x8SJNJmwrzakNM9",       // Link de tu página de citas de Google Calendar
-  CALENDAR_EMBED: false,  // true para mostrar la agenda dentro de la página
+  CALENDAR_EMBED: "https://calendar.google.com/calendar/appointments/schedules/AcZssZ1PUFSOkSxmD-AkmTV1aSdjVR6NjhTgcffAWDGkrvta16kAHe4Yg9Zdr_5l-8kY0GyoHj3KjF0c?gv=true",     // URL larga de Google Calendar (…/appointments/schedules/…?gv=true): abre la agenda en una ventana sin salir de la página
   VIDEO_URL: ""           // Link embebible de YouTube del video de bienvenida (vacío = se oculta)
 };
 const btn = document.getElementById('calbtn');
 btn.href = CONFIG.CALENDAR_URL || 'https://wa.me/14702101952';
-if (CONFIG.CALENDAR_URL && CONFIG.CALENDAR_EMBED) {
-  const f = document.createElement('iframe');
-  f.src = CONFIG.CALENDAR_URL; f.title = 'Agenda de la Sesión de Claridad'; f.loading = 'lazy';
-  document.getElementById('cal').appendChild(f);
+btn.target = '_blank'; btn.rel = 'noopener';
+if (CONFIG.CALENDAR_EMBED) {
+  const m = document.getElementById('calm'), box = document.getElementById('calf');
+  const shut = () => { m.classList.remove('on'); document.body.style.overflow = ''; btn.focus(); };
+  btn.addEventListener('click', e => {
+    e.preventDefault();
+    if (!box.firstChild) { const f = document.createElement('iframe'); f.src = CONFIG.CALENDAR_EMBED; f.title = 'Agenda de la Sesión de Claridad'; box.appendChild(f); }
+    m.classList.add('on'); document.body.style.overflow = 'hidden'; document.getElementById('calx').focus();
+  });
+  document.getElementById('calx').addEventListener('click', shut);
+  m.addEventListener('click', e => { if (e.target === m) shut(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && m.classList.contains('on')) shut(); });
 }
 if (CONFIG.VIDEO_URL) {
   const v = document.getElementById('video'); v.hidden = false;
