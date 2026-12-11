@@ -403,3 +403,16 @@ h1,h2,h3,.btn,.mq,.big-n,.st b,.five b,.price b,.cal b,.tile h3,.modal h3{font-f
 @media(max-width:560px){.cd-t div{min-width:58px}}
 [hidden]{display:none!important}
 .bono{font:800 15px/1 var(--disp);background:#fff;color:var(--orange);border-radius:999px;padding:9px 14px}
+
+/* encaje: con quién trabajo */
+.encaje{padding-bottom:0}
+.enc-g{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center}
+.enc-t{font:800 clamp(28px,3.2vw,44px)/1.08 var(--disp);letter-spacing:-.03em}
+.enc-l{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.enc-l li{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:20px 20px 22px 54px;position:relative}
+.enc-l li::before{content:"";position:absolute;left:20px;top:22px;width:20px;height:20px;border-radius:50%;background:#3f9c8c url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/12px no-repeat}
+.enc-l b{display:block;font:800 19px/1.15 var(--disp);letter-spacing:-.01em}
+.enc-l span{display:block;margin-top:6px;color:var(--mut);font-size:15px;line-height:1.45}
+.enc-f{margin-top:22px;color:var(--mut);font:500 14px/1.5 var(--mono)}
+@media(max-width:980px){.enc-g{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.enc-l{grid-template-columns:minmax(0,1fr)}}
