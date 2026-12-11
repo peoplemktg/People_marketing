@@ -388,3 +388,17 @@ h1,h2,h3,.btn,.mq,.big-n,.st b,.five b,.price b,.cal b,.tile h3,.modal h3{font-f
 .nxc.go::after{content:"";position:absolute;width:260px;aspect-ratio:1;border-radius:50%;right:-90px;top:-90px;background:rgba(255,255,255,.12)}
 .btn.wa .arw{background:#0b2b17;color:#25d366}
 @media(max-width:760px){.nx2{grid-template-columns:minmax(0,1fr)}}
+
+/* contador y ahorro */
+.cd{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;border:1px solid rgba(255,68,25,.45);background:rgba(255,68,25,.08);border-radius:20px;padding:18px 22px;margin-bottom:14px}
+.cd-l{font:700 clamp(17px,1.5vw,20px)/1.2 var(--disp)}
+.cd-t{display:flex;gap:10px}
+.cd-t div{min-width:72px;text-align:center;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:10px 8px}
+.cd-t b{display:block;font:800 clamp(26px,2.6vw,34px)/1 var(--disp);letter-spacing:-.02em;font-variant-numeric:tabular-nums;color:var(--orange)}
+.cd-t small{font:500 11px var(--mono);color:var(--mut);text-transform:uppercase}
+.save{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.save s{font:700 18px var(--disp);opacity:.75}
+.save span{font:800 13px/1 var(--disp);background:#fff;color:var(--ink);border-radius:999px;padding:7px 12px}
+.plan:not(.main) .save span{background:var(--orange);color:#fff}
+@media(max-width:560px){.cd-t div{min-width:58px}}
+[hidden]{display:none!important}

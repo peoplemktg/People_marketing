@@ -95,15 +95,19 @@
 
 <section class="band" id="precio" style="padding-top:0"><div class="wrap">
 <div class="head"><span class="eyebrow">Tu inversión</span><h2 class="disp">Cupo de fundador<span class="dot"></span></h2><p>Estoy abriendo solo 3 cupos a precio de fundador, a cambio de que compartas tus resultados y me des tu testimonio si el programa funciona. Los USD 97 de tu Sesión de Claridad ya están descontados.</p></div>
-<div class="plans">
+<div class="cd" id="cd" hidden><span class="cd-l">Tu cupo de fundador vence en</span><div class="cd-t"><div><b id="cdd">0</b><small>días</small></div><div><b id="cdh">00</b><small>horas</small></div><div><b id="cdm">00</b><small>min</small></div><div><b id="cds">00</b><small>seg</small></div></div></div>
+<div class="cd off" id="cdx" hidden><span class="cd-l">Tu cupo de fundador ya venció.</span><a class="btn sm wa" id="cdwa" href="#" target="_blank" rel="noopener">Pregúntame si queda alguno</a></div>
+<div class="plans" id="plans">
 <div class="plan main">
 <span class="k">Fundador · pago de contado</span>
+<div class="save"><s>USD 1.903</s><span>Ahorras USD 1.003</span></div>
 <div class="amt"><small>USD</small>900</div>
 <p class="was">Fundador USD 997 menos los USD 97 de tu sesión · precio normal USD 2.000</p>
 <a class="btn w" id="pay1" href="#">Pagar de contado <span class="arw"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
 </div>
 <div class="plan">
 <span class="k">Fundador · 2 cuotas</span>
+<div class="save"><s>2 × USD 990</s><span>Ahorras USD 1.030</span></div>
 <div class="amt"><small>USD</small>475<em>× 2</em></div>
 <p class="was">Una hoy y otra en 30 días</p>
 <a class="btn line" id="pay2" href="#">Pagar en 2 cuotas</a>
@@ -149,7 +153,7 @@ const CONFIG = {
   PAGO_CUOTAS: "https://whop.com/checkout/plan_grLxVQJdMyBdI",   // Link de Whop: fundador 2 cuotas de USD 475
   VIDEO_URL: ""      // Link embebible de YouTube con testimonios (vacío = se oculta)
 };
-/* Personaliza el saludo agregando ?n=Nombre al link. Ej: programa-90.html?n=Laura */
+/* Personaliza el saludo agregando ?n=Nombre al link. Ej: programa-90.html?n=Laura&hasta=2026-12-20 */
 const n = new URLSearchParams(location.search).get('n');
 if (n) { const h = document.getElementById('holan'); h.querySelector('b').textContent = n.slice(0, 40); h.hidden = false; document.getElementById('hola').style.display = 'none'; document.title = n.slice(0, 40) + ', tu plan de 90 días · People Marketing'; }
 const wa = 'https://wa.me/14702101952?text=' + encodeURIComponent('Hola David, tengo una pregunta sobre el programa de 90 días');
@@ -157,6 +161,30 @@ document.getElementById('wa').href = wa;
 document.getElementById('pay1').href = CONFIG.PAGO_CONTADO || wa;
 document.getElementById('pay2').href = CONFIG.PAGO_CUOTAS || wa;
 if (VideoSlot(document.getElementById('video'), CONFIG.VIDEO_URL, { title: 'Así trabajamos', sub: 'Testimonios de clientes' })) document.getElementById('casos').hidden = false;
+
+/* Contador real: agrega &hasta=AAAA-MM-DD (o AAAA-MM-DDTHH:MM) al link con la fecha en que vence su cupo */
+const hasta = new URLSearchParams(location.search).get('hasta');
+const fin = hasta && /^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2})?$/.test(hasta) ? new Date(hasta.length === 10 ? hasta + 'T23:59:59' : hasta + ':00') : null;
+if (fin && !isNaN(fin)) {
+  const cd = document.getElementById('cd'), pad = x => String(x).padStart(2, '0');
+  const tick = () => {
+    const ms = fin - Date.now();
+    if (ms <= 0) {
+      cd.hidden = true; document.getElementById('plans').hidden = true;
+      document.getElementById('cdx').hidden = false;
+      document.getElementById('cdwa').href = 'https://wa.me/14702101952?text=' + encodeURIComponent('Hola David, vi que venció mi cupo de fundador. ¿Queda alguno?');
+      return;
+    }
+    cd.hidden = false;
+    const t = Math.floor(ms / 1000);
+    document.getElementById('cdd').textContent = Math.floor(t / 86400);
+    document.getElementById('cdh').textContent = pad(Math.floor(t % 86400 / 3600));
+    document.getElementById('cdm').textContent = pad(Math.floor(t % 3600 / 60));
+    document.getElementById('cds').textContent = pad(t % 60);
+    setTimeout(tick, 1000);
+  };
+  tick();
+}
 SalesMap(document.getElementById('map'), { sources: [{ name: 'Referidos' }, { name: 'Anuncios' }, { name: 'Seguimiento con CRM' }, { name: 'Equipo con metas' }, { name: 'Clientes que vuelven' }], target: 'Tus ingresos' });
 }
 </script>
