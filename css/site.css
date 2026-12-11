@@ -402,3 +402,4 @@ h1,h2,h3,.btn,.mq,.big-n,.st b,.five b,.price b,.cal b,.tile h3,.modal h3{font-f
 .plan:not(.main) .save span{background:var(--orange);color:#fff}
 @media(max-width:560px){.cd-t div{min-width:58px}}
 [hidden]{display:none!important}
+.bono{font:800 15px/1 var(--disp);background:#fff;color:var(--orange);border-radius:999px;padding:9px 14px}
