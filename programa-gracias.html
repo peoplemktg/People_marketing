@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bienvenido al programa · People Marketing</title>
+<meta name="claude:search" content="Página de bienvenida tras pagar el programa de 90 días de People Marketing: confirmación de pago, video de bienvenida, 4 siguientes pasos con botones (acuerdo, formulario de accesos, sesión de arranque, grupo de WhatsApp) y soporte por WhatsApp.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=IBM+Plex+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<style>
+.ty{min-height:auto;padding-bottom:clamp(48px,7vw,96px)}
+.ok{display:inline-flex;align-items:center;gap:10px;font:500 13px/1 var(--mono);color:var(--teal-l);border:1px solid #24423d;border-radius:999px;padding:10px 16px;margin-bottom:28px;background:rgba(63,156,140,.08)}
+.ok i{width:10px;height:10px;border-radius:50%;background:var(--teal-l);animation:breathe 2s infinite}
+.ty h1{font-size:clamp(40px,7vw,104px)}
+.cal{margin-top:clamp(28px,4vw,48px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center;background:var(--orange);border-radius:var(--r);padding:clamp(22px,3vw,36px)}
+.cal b{display:block;font-size:clamp(22px,2.4vw,32px);font-weight:800;font-stretch:115%;letter-spacing:-.03em;line-height:1.05}
+.cal span{display:block;margin-top:8px;font-size:16px}
+.cal iframe{grid-column:1/-1;width:100%;height:640px;border:0;border-radius:16px;background:#fff}
+.vid{margin-top:20px}
+.prep .tile b{display:block;font-size:19px;letter-spacing:-.01em;line-height:1.25;margin-top:4px}
+.prep .tile .n{font:500 13px var(--mono);color:var(--orange)}
+@media(max-width:640px){.cal{grid-template-columns:minmax(0,1fr)}.cal .btn{width:100%}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a href="index.html" aria-label="People Marketing, inicio"><img class="logo" src="assets/logo-people-reversed.png" alt="People Marketing" width="124" height="32"></a>
+<div class="who-chip"><img src="assets/founder.jpg" alt="" width="34" height="34"><span><b>David</b> · consultor de ventas</span></div>
+</div></header>
+
+<main class="hero ty grid-bg"><div class="wrap">
+<span class="ok"><i></i>Pago recibido · ya estás en el programa</span>
+<h1 class="disp">
+<span class="ln"><span>Bienvenido.</span></span>
+<span class="ln"><span>Ahora <span class="mk">arrancamos</span><span class="dot"></span></span></span>
+</h1>
+<p class="sub" style="margin-top:22px;max-width:40em">En los próximos 90 días vamos a instalar tu sistema de ventas. Para empezar con todo, completa estos 4 pasos en las próximas 48 horas.</p>
+<div class="video vid" id="video" hidden></div>
+</div></main>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<div class="nx">
+<div class="nx-i"><span class="n">01</span><div><b>Firma el acuerdo</b><span>Te llega a tu correo en las próximas horas. Es una página: qué incluye, las fechas y la garantía.</span></div></div>
+<div class="nx-i"><span class="n">02</span><div><b>Llena el formulario de accesos</b><span>Tus ventas de los últimos 3 meses, tu cuenta de anuncios y tu WhatsApp Business. Toma 10 minutos.</span></div><a class="btn sm" id="fbtn" href="#" target="_blank" rel="noopener">Llenar formulario</a></div>
+<div class="nx-i"><span class="n">03</span><div><b>Agenda tu sesión de arranque</b><span>90 minutos para definir metas, revisar tus números y arrancar la construcción.</span></div><a class="btn sm" id="abtn" href="#" target="_blank" rel="noopener">Elegir horario</a></div>
+<div class="nx-i"><span class="n">04</span><div><b>Entra a tu grupo de WhatsApp</b><span>Te agrego a un grupo contigo para el día a día. Escríbeme y te agrego hoy.</span></div><a class="btn sm wa" id="gbtn" href="#" target="_blank" rel="noopener">Avisar por WhatsApp</a></div>
+<div class="nx-i" id="com" hidden><span class="n">05</span><div><b>Únete a la comunidad de clientes</b><span>Avisos, recursos y lo que aprenden otros dueños que están instalando su sistema.</span></div><a class="btn sm wa" id="cbtn" href="#" target="_blank" rel="noopener">Unirme a la comunidad</a></div>
+</div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<div class="help">
+<div><b>¿Dudas o algo no te funcionó?</b><span>Escríbeme por WhatsApp y te respondo en horario laboral, en menos de 24 horas.</span></div>
+<a class="btn wa" id="sbtn" href="#" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+</div>
+</div></section>
+
+<footer class="foot"><div class="wrap">
+<img src="assets/logo-people-reversed.png" alt="People Marketing" width="116" height="30">
+<ul>
+<li><a href="https://wa.me/14702101952">WhatsApp +1 (470) 210-1952</a></li>
+<li><a href="mailto:info@peoplemarketing.us">info@peoplemarketing.us</a></li>
+<li>Tampa, FL</li>
+</ul>
+</div></footer>
+
+<script src="js/ui.js"></script>
+<script>
+{
+/* ===== Configuración: cambia solo estos valores ===== */
+const CONFIG = {
+  FORM_URL: "",       // Formulario de accesos (Google Forms u otro)
+  ARRANQUE_URL: "",   // Agenda de la sesión de arranque
+  COMUNIDAD_URL: "",  // Link de invitación a la comunidad de WhatsApp (vacío = se oculta)
+  VIDEO_URL: ""       // Link embebible de YouTube del video de bienvenida (vacío = se oculta)
+};
+const wa = t => 'https://wa.me/14702101952?text=' + encodeURIComponent(t);
+document.getElementById('fbtn').href = CONFIG.FORM_URL || wa('Hola David, ya pagué el programa. ¿Me pasas el formulario de accesos?');
+document.getElementById('abtn').href = CONFIG.ARRANQUE_URL || wa('Hola David, ya pagué el programa. Quiero agendar mi sesión de arranque.');
+document.getElementById('gbtn').href = wa('Hola David, ya pagué el programa. Agrégame al grupo de WhatsApp, por favor.');
+document.getElementById('sbtn').href = wa('Hola David, tengo una pregunta sobre el programa.');
+if (CONFIG.COMUNIDAD_URL) { document.getElementById('com').hidden = false; document.getElementById('cbtn').href = CONFIG.COMUNIDAD_URL; }
+if (CONFIG.VIDEO_URL) {
+  const v = document.getElementById('video'); v.hidden = false;
+  const f = document.createElement('iframe');
+  f.src = CONFIG.VIDEO_URL; f.title = 'Bienvenida de David'; f.allow = 'accelerometer; encrypted-media; picture-in-picture'; f.allowFullscreen = true;
+  v.appendChild(f);
+}
+}
+</script>
+</body>
+</html>

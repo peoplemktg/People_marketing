@@ -349,3 +349,11 @@ h1,h2,h3,.btn,.mq,.big-n,.st b,.five b,.price b,.cal b,.tile h3,.modal h3{font-f
 .plan.main .was{color:rgba(255,255,255,.9)}
 @media(max-width:980px){.win{grid-template-columns:repeat(2,minmax(0,1fr))}.track.t5{grid-template-columns:repeat(2,minmax(0,1fr))}.who3{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:700px){.guar,.plans{grid-template-columns:minmax(0,1fr)}.win,.track.t5{grid-template-columns:minmax(0,1fr)}}
+
+/* programa gracias */
+.nx{display:flex;flex-direction:column;gap:12px}
+.nx-i{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:20px;align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:22px 24px}
+.nx-i .n{width:44px;font:800 28px/1 var(--disp);color:var(--orange);letter-spacing:-.03em}
+.nx-i b{display:block;font:800 20px/1.15 var(--disp)}
+.nx-i div>span{display:block;margin-top:6px;color:var(--mut);font-size:16px}
+@media(max-width:640px){.nx-i{grid-template-columns:auto minmax(0,1fr)}.nx-i .btn{grid-column:1/-1;width:100%}}
