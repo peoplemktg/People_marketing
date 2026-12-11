@@ -357,3 +357,6 @@ h1,h2,h3,.btn,.mq,.big-n,.st b,.five b,.price b,.cal b,.tile h3,.modal h3{font-f
 .nx-i b{display:block;font:800 20px/1.15 var(--disp)}
 .nx-i div>span{display:block;margin-top:6px;color:var(--mut);font-size:16px}
 @media(max-width:640px){.nx-i{grid-template-columns:auto minmax(0,1fr)}.nx-i .btn{grid-column:1/-1;width:100%}}
+
+.hola-n{font:700 clamp(22px,2.6vw,34px)/1.15 var(--disp);letter-spacing:-.02em;color:#cfcfcf;margin-bottom:18px}
+.hola-n b{font-weight:800;font-size:1.5em;color:var(--orange)}

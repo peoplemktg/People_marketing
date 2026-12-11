@@ -20,6 +20,7 @@
 
 <main class="hero grid-bg"><div class="wrap">
 <span class="eyebrow" id="hola">Tu plan de 90 días</span>
+<p class="hola-n" id="holan" hidden><b></b><span>, este es tu plan de 90 días</span></p>
 <h1 class="disp">
 <span class="ln"><span>De vender cuando se puede</span></span>
 <span class="ln"><span>a vender <span class="mk">con sistema</span><span class="dot"></span></span></span>
@@ -149,7 +150,7 @@ const CONFIG = {
 };
 /* Personaliza el saludo agregando ?n=Nombre al link. Ej: programa-90.html?n=Laura */
 const n = new URLSearchParams(location.search).get('n');
-if (n) document.getElementById('hola').textContent = n.slice(0, 40) + ', este es tu plan de 90 días';
+if (n) { const h = document.getElementById('holan'); h.querySelector('b').textContent = n.slice(0, 40); h.hidden = false; document.getElementById('hola').style.display = 'none'; document.title = n.slice(0, 40) + ', tu plan de 90 días · People Marketing'; }
 const wa = 'https://wa.me/14702101952?text=' + encodeURIComponent('Hola David, tengo una pregunta sobre el programa de 90 días');
 document.getElementById('wa').href = wa;
 document.getElementById('pay1').href = CONFIG.PAGO_CONTADO || wa;
