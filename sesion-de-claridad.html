@@ -32,7 +32,7 @@
 <span class="micro">USD 97 · 60 min · videollamada</span>
 </div>
 </div>
-<div><div class="map" id="map" role="img" aria-label="Mapa de un negocio sin sistema: el dinero se pierde en WhatsApp por falta de seguimiento, en Instagram por falta de respuesta, y los anuncios están sin usar"><span class="cap">así se ve hoy un negocio sin sistema</span><svg aria-hidden="true"></svg></div><div class="legend"><span class="in"><b>$</b>entra a tu negocio</span><span class="out"><b>$</b>se pierde en el camino</span></div></div>
+<div><div class="map" id="map" role="img" aria-label="Mapa de un negocio sin sistema: el dinero se pierde por respuestas tarde, vendedores sin metas ni control, prospectos sin CRM y canales digitales apagados"><span class="cap">así se ve hoy un negocio sin sistema</span><svg aria-hidden="true"></svg></div><div class="legend"><span class="in"><b>$</b>entra a tu negocio</span><span class="out"><b>✕</b>ahí se rompe y lo pierdes</span></div></div>
 </div>
 </div></section>
 
@@ -232,7 +232,7 @@ const CONFIG = {
 };
 
 SalesMap(document.getElementById('map'), {
-  sources: [{ name: 'Referidos' }, { name: 'WhatsApp', leak: 'sin seguimiento' }, { name: 'Tu local' }, { name: 'Instagram', leak: 'sin respuesta' }, { name: 'Anuncios', off: true }],
+  sources: [{ name: 'Referidos' }, { name: 'Mensajes y leads', leak: 'respuesta tarde' }, { name: 'Vendedores', leak: 'sin metas ni control' }, { name: 'Prospectos', leak: 'sin CRM, se olvidan' }, { name: 'Canales digitales', leak: 'apagados' }],
   target: 'Tus ingresos'
 });
 

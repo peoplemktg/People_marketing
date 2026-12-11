@@ -63,8 +63,8 @@ h1,h2,h3,.btn,.mq,.big-n,.st b,.five b,.price b,.cal b,.tile h3,.modal h3{font-f
 .hero .acts{margin-top:28px;display:flex;flex-wrap:wrap;gap:16px 20px;align-items:center}
 
 /* map */
-.map{position:relative;height:clamp(330px,34vw,440px);border-radius:var(--r);border:1px solid var(--line);background-color:rgba(255,255,255,.02)}
-.map svg{position:absolute;left:18px;top:22px;width:calc(100% - 36px);height:calc(100% - 44px);overflow:visible}
+.map{position:relative;height:clamp(380px,38vw,480px);border-radius:var(--r);border:1px solid var(--line);background-color:rgba(255,255,255,.02)}
+.map svg{position:absolute;left:18px;top:22px;width:calc(100% - 36px);height:calc(100% - 74px);overflow:visible}
 .map .r{fill:none;stroke:rgba(255,255,255,.28);stroke-width:1.5}
 .map .rl{fill:none;stroke:var(--red);stroke-width:1.5}
 .map .chip rect{fill:#1a1a1a;stroke:#333}
@@ -258,3 +258,16 @@ h1,h2,h3,.btn,.mq,.big-n,.st b,.five b,.price b,.cal b,.tile h3,.modal h3{font-f
 .opts.pills .opt{min-height:46px;padding:10px 16px 10px 12px;border-radius:999px}
 .f.bad .opt{border-color:var(--red)}
 @media(max-width:560px){.opts.pills{display:flex}.f legend small{padding-left:0}}
+
+/* mapa v3: dónde se rompe */
+.map .r.ok{stroke:rgba(127,209,194,.55)}
+.map .rd{fill:none;stroke:rgba(255,107,94,.45);stroke-width:1.5}
+.map .chip.bad circle{fill:var(--red)}
+.map .chip.bad rect{stroke:rgba(255,107,94,.35)}
+.map .lk path{fill:none;stroke:var(--red);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.map .lk .ring{fill:rgba(255,107,94,.12);stroke:none;transform-box:fill-box;transform-origin:center;animation:breathe 1.6s ease-in-out infinite}
+.map .lk text{font-weight:600}
+.lostc{position:absolute;left:20px;bottom:14px;font:500 12px/1 var(--mono);color:var(--mut);display:flex;align-items:center;gap:10px}
+.lostc b{font:800 18px/1 var(--disp);color:var(--red);letter-spacing:-.01em}
+.lostc.tk b{animation:tk .35s var(--ease)}
+@keyframes tk{from{transform:translateY(-4px);opacity:.4}to{transform:none;opacity:1}}
