@@ -250,6 +250,7 @@
 </div>
 
 <script src="js/map.js"></script>
+<script src="js/video.js"></script>
 <script src="js/ui.js"></script>
 <script>
 {
@@ -270,12 +271,7 @@ const scrim = $('#scrim'), form = $('#form'), nav = $('#nav'), back = $('#back')
 const steps = ['1', '2', '3'];
 let cur = 0, lastFocus = null;
 
-if (CONFIG.VIDEO_URL) {
-  $('#video-sec').hidden = false;
-  const f = document.createElement('iframe');
-  f.src = CONFIG.VIDEO_URL; f.title = 'Video de David'; f.allow = 'accelerometer; encrypted-media; picture-in-picture'; f.allowFullscreen = true;
-  $('#video').appendChild(f);
-}
+if (VideoSlot($('#video'), CONFIG.VIDEO_URL, { title: 'Te lo explico en un minuto', sub: 'David · 1 min' })) $('#video-sec').hidden = false;
 $('#pay').href = CONFIG.HOTMART_URL || '#';
 
 $$('input[name=pautahoy]').forEach(r => r.addEventListener('change', () => {

@@ -43,9 +43,21 @@
 </div></main>
 
 <section class="band" style="padding-top:0"><div class="wrap">
-<div class="nx">
-<div class="nx-i"><span class="n">01</span><div><b>Agenda tu sesión de arranque</b><span>En esta sesión firmamos el acuerdo, revisamos tus números y recogemos todo lo necesario para iniciar.</span></div><a class="btn sm" id="abtn" href="#" target="_blank" rel="noopener">Elegir horario</a></div>
-<div class="nx-i"><span class="n">02</span><div><b>Entra al grupo de WhatsApp</b><span>Ahí recibes avisos y resolvemos el día a día durante los 90 días.</span></div><a class="btn sm wa" id="gbtn" href="#" target="_blank" rel="noopener">Unirme al grupo</a></div>
+<div class="nx2">
+<div class="nxc go">
+<span class="tag">Paso 1 · hoy</span>
+<span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4M8.5 14.5l2.2 2.2 4.8-4.8"/></svg></span>
+<h3>Agenda tu sesión de arranque</h3>
+<p>90 minutos donde firmamos el acuerdo, revisamos tus números y recogemos todo lo necesario para iniciar.</p>
+<a class="btn w big" id="abtn" href="#" target="_blank" rel="noopener">Elegir mi horario <span class="arw"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+</div>
+<div class="nxc">
+<span class="tag">Paso 2 · hoy</span>
+<span class="ic g"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11 11 0 0 0 3.2 17.1L2 22l5-1.3A11 11 0 0 0 20.5 3.5Z"/><path d="M8.5 9.5c.5 2.6 3 5.1 5.6 5.6l1.4-1.4 2 1-.6 1.8c-4.5.3-9.6-4.8-9.3-9.3l1.8-.6 1 2z"/></svg></span>
+<h3>Entra al grupo de WhatsApp</h3>
+<p>Ahí recibes avisos, resolvemos dudas y llevamos el día a día durante los 90 días.</p>
+<a class="btn big wa" id="gbtn" href="#" target="_blank" rel="noopener">Unirme al grupo <span class="arw"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+</div>
 </div>
 </div></section>
 
@@ -65,6 +77,7 @@
 </ul>
 </div></footer>
 
+<script src="js/video.js"></script>
 <script src="js/ui.js"></script>
 <script>
 {
@@ -78,12 +91,7 @@ const wa = t => 'https://wa.me/14702101952?text=' + encodeURIComponent(t);
 document.getElementById('abtn').href = CONFIG.ARRANQUE_URL || wa('Hola David, ya pagué el programa. Quiero agendar mi sesión de arranque.');
 document.getElementById('gbtn').href = CONFIG.GRUPO_URL || wa('Hola David, ya pagué el programa. Agrégame al grupo de WhatsApp, por favor.');
 document.getElementById('sbtn').href = wa('Hola David, tengo una pregunta sobre el programa.');
-if (CONFIG.VIDEO_URL) {
-  const v = document.getElementById('video'); v.hidden = false;
-  const f = document.createElement('iframe');
-  f.src = CONFIG.VIDEO_URL; f.title = 'Bienvenida de David'; f.allow = 'accelerometer; encrypted-media; picture-in-picture'; f.allowFullscreen = true;
-  v.appendChild(f);
-}
+VideoSlot(document.getElementById('video'), CONFIG.VIDEO_URL, { title: 'Bienvenido al programa', sub: 'David · 2 min' });
 }
 </script>
 </body>

@@ -74,6 +74,7 @@
 
 <div class="scrim" id="calm" role="dialog" aria-modal="true" aria-label="Elige tu horario"><div class="modal calmodal"><div class="mtop"><span class="pstep">Elige tu horario</span><button class="x" type="button" id="calx" aria-label="Cerrar"><svg class="ico" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></button></div><div id="calf"></div></div></div>
 
+<script src="js/video.js"></script>
 <script src="js/ui.js"></script>
 <script>
 {
@@ -98,12 +99,7 @@ if (CONFIG.CALENDAR_EMBED) {
   m.addEventListener('click', e => { if (e.target === m) shut(); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && m.classList.contains('on')) shut(); });
 }
-if (CONFIG.VIDEO_URL) {
-  const v = document.getElementById('video'); v.hidden = false;
-  const f = document.createElement('iframe');
-  f.src = CONFIG.VIDEO_URL; f.title = 'Mensaje de David'; f.allow = 'accelerometer; encrypted-media; picture-in-picture'; f.allowFullscreen = true;
-  v.appendChild(f);
-}
+VideoSlot(document.getElementById('video'), CONFIG.VIDEO_URL, { title: 'Mira esto antes de tu sesión', sub: 'David · 2 min' });
 }
 </script>
 </body>

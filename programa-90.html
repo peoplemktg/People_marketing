@@ -139,6 +139,7 @@
 </div></footer>
 
 <script src="js/map.js"></script>
+<script src="js/video.js"></script>
 <script src="js/ui.js"></script>
 <script>
 {
@@ -155,12 +156,7 @@ const wa = 'https://wa.me/14702101952?text=' + encodeURIComponent('Hola David, t
 document.getElementById('wa').href = wa;
 document.getElementById('pay1').href = CONFIG.PAGO_CONTADO || wa;
 document.getElementById('pay2').href = CONFIG.PAGO_CUOTAS || wa;
-if (CONFIG.VIDEO_URL) {
-  document.getElementById('casos').hidden = false;
-  const f = document.createElement('iframe');
-  f.src = CONFIG.VIDEO_URL; f.title = 'Testimonios'; f.allow = 'accelerometer; encrypted-media; picture-in-picture'; f.allowFullscreen = true;
-  document.getElementById('video').appendChild(f);
-}
+if (VideoSlot(document.getElementById('video'), CONFIG.VIDEO_URL, { title: 'Así trabajamos', sub: 'Testimonios de clientes' })) document.getElementById('casos').hidden = false;
 SalesMap(document.getElementById('map'), { sources: [{ name: 'Referidos' }, { name: 'Anuncios' }, { name: 'Seguimiento con CRM' }, { name: 'Equipo con metas' }, { name: 'Clientes que vuelven' }], target: 'Tus ingresos' });
 }
 </script>
