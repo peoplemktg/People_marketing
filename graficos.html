@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Opciones de gráfico · People Marketing</title>
-<meta name="claude:search" content="Página oscura de prueba con cuatro gráficos animados para el sitio de People Marketing: 100 puntos que se caen hasta que 8 compran, ventas de 12 meses en montaña rusa contra una línea pareja, una calculadora del dinero que pregunta y no compra, y el recorrido de un canal de venta digital desde el producto hasta la venta.">
+<meta name="claude:search" content="Página oscura de prueba con gráficos animados para el sitio de People Marketing: el recorrido de un canal de venta digital, números en niebla que se aclaran, un camino que da vueltas contra una ruta directa tipo GPS, y tarjetas con preguntas del dueño que se voltean para mostrar la respuesta.">
 <meta name="robots" content="noindex,nofollow">
 <link rel="icon" href="assets/favicon-32.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,45 +19,45 @@
 .box .cap{position:absolute;left:20px;top:-12px;background:var(--bg);padding:0 10px;font:500 12px/24px var(--mono);color:var(--mut)}
 .duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center}
 @media(max-width:820px){.duo{grid-template-columns:minmax(0,1fr)}}
-/* B */
-.ride .tg{display:inline-flex;border:1px solid #333;border-radius:99px;padding:4px;margin-bottom:18px}
-.ride .tg button{background:none;border:0;color:var(--mut);font:700 14px/1 var(--disp);padding:11px 18px;border-radius:99px;cursor:pointer;min-height:44px}
-.ride .tg button.on{background:var(--w);color:var(--bg)}
-.ride .tg button.on.ok{background:var(--orange);color:#fff}
-.ride svg{width:100%;height:clamp(220px,26vw,300px);display:block;overflow:visible}
-.ride .ax{font:500 11px var(--mono);fill:var(--mut)}
-.ride .gl{stroke:#232323}
-.ride .ln{fill:none;stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round;transition:stroke .5s}
-.ride .ar{transition:fill .5s}
-.ride .say{font:800 clamp(20px,2.2vw,28px)/1.15 var(--disp);letter-spacing:-.02em;margin-top:16px;min-height:2.4em}
-/* C */
-.calc label{display:block;font:700 15px/1.3 var(--sans);margin:0 0 8px}
-.calc .row2{display:flex;align-items:center;gap:14px;margin-bottom:22px}
-.calc input[type=range]{flex:1;accent-color:var(--orange);height:44px}
-.calc output{font:500 20px/1 var(--mono);min-width:5.5ch;text-align:right}
-.calc .res{border-radius:20px;background:var(--orange);padding:26px;color:#fff}
-.calc .res span{display:block;font:500 13px/1.4 var(--mono);opacity:.9}
-.calc .res b{display:block;font:800 clamp(44px,6vw,76px)/1 var(--disp);letter-spacing:-.04em;margin:8px 0 12px;font-variant-numeric:tabular-nums}
-.calc .res i{font-style:normal;font:700 17px/1.35 var(--disp)}
-/* D */
-.flow .rail{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;padding-top:6px}
-.flow .rail::before{content:"";position:absolute;left:4%;right:4%;top:34px;height:2px;background:linear-gradient(90deg,#333,var(--orange))}
-.flow .nd{position:relative;text-align:center;opacity:.35;transition:opacity .5s}
-.flow .nd.on{opacity:1}
-.flow .nd .c{width:58px;height:58px;margin:0 auto 12px;border-radius:50%;background:#1a1a1a;border:2px solid #333;display:grid;place-items:center;font:800 18px/1 var(--disp);color:var(--w);position:relative;z-index:1;transition:border-color .4s,background .4s,box-shadow .4s}
-.flow .nd.on .c{border-color:var(--orange)}
-.flow .nd.hit .c{background:var(--orange);box-shadow:0 0 0 6px rgba(255,68,25,.2)}
-.flow .nd b{display:block;font:700 14px/1.25 var(--disp)}
-.flow .nd span{display:block;font-size:13px;line-height:1.35;color:var(--mut);margin-top:4px}
-.flow .ia{position:absolute;top:-6px;right:calc(50% - 40px);z-index:2;font:500 10px/1 var(--mono);background:var(--teal);color:#fff;border-radius:99px;padding:4px 6px}
-.flow .pk{position:absolute;top:28px;width:14px;height:14px;border-radius:50%;background:#ffd23f;box-shadow:0 0 12px #ffd23f;z-index:3;pointer-events:none}
-.flow .mo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:34px;border-top:1px solid var(--line);padding-top:22px}
-.flow .mo div{display:grid;gap:8px}
-.flow .mo small{font:500 12px/1 var(--mono);color:var(--mut)}
-.flow .mo .bar{height:12px;border-radius:99px;background:#1d1d1d;overflow:hidden}
-.flow .mo .bar i{display:block;height:100%;width:0;background:var(--orange);border-radius:99px;transition:width 1.4s var(--ease)}
-.flow .mo b{font:700 14px/1.3 var(--disp)}
-@media(max-width:820px){.flow .rail{grid-template-columns:minmax(0,1fr);gap:16px}.flow .rail::before{left:28px;right:auto;top:10px;bottom:10px;width:2px;height:auto;background:linear-gradient(180deg,#333,var(--orange))}.flow .nd{display:grid;grid-template-columns:58px minmax(0,1fr);gap:14px;text-align:left;align-items:center}.flow .nd .c{margin:0}.flow .ia{right:auto;left:40px}.flow .pk{display:none}.flow .mo{grid-template-columns:minmax(0,1fr)}}
+/* E */
+.fog .tg,.gps .tg{display:inline-flex;border:1px solid #333;border-radius:99px;padding:4px;margin-bottom:18px}
+.tg button{background:none;border:0;color:var(--mut);font:700 14px/1 var(--disp);padding:11px 18px;border-radius:99px;cursor:pointer;min-height:44px}
+.tg button.on{background:var(--w);color:var(--bg)}
+.tg button.on.ok{background:var(--orange);color:#fff}
+.say{font:800 clamp(20px,2.2vw,28px)/1.15 var(--disp);letter-spacing:-.02em;margin-top:18px}
+.fog .stage{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.fog .kp{border-radius:18px;background:#161616;border:1px solid #2a2a2a;padding:18px;min-height:132px;display:flex;flex-direction:column;justify-content:space-between;transition:filter .9s var(--ease),opacity .9s}
+.fog .kp small{font:500 12px/1.3 var(--mono);color:var(--mut)}
+.fog .kp b{font:800 clamp(24px,2.6vw,34px)/1 var(--disp);letter-spacing:-.03em}
+.fog .kp span{font-size:13px;color:var(--teal-l)}
+.fog .kp .pb{height:8px;border-radius:99px;background:#262626;overflow:hidden}.fog .kp .pb i{display:block;height:100%;width:75%;background:var(--orange)}
+.fog .q{position:absolute;inset:0;display:grid;place-content:center;gap:10px;text-align:center;transition:opacity .7s;pointer-events:none}
+.fog .q p{font:800 clamp(18px,2.2vw,28px)/1.15 var(--disp);color:#fff;text-shadow:0 2px 18px #000}
+.fog .q p:nth-child(2){opacity:.75}.fog .q p:nth-child(3){opacity:.5}
+.fog.blind .kp{filter:blur(9px) grayscale(1);opacity:.55}
+.fog:not(.blind) .q{opacity:0}
+@media(max-width:820px){.fog .stage{grid-template-columns:repeat(2,minmax(0,1fr))}.fog .kp b{font-size:21px}}
+/* F */
+.gps svg{width:100%;height:clamp(240px,28vw,320px);display:block;overflow:visible}
+.gps .road{fill:none;stroke:#2c2c2c;stroke-width:2;stroke-dasharray:3 7}
+.gps .pth{fill:none;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.gps .lb{font:700 14px var(--disp);fill:#fff}
+.gps .sm{font:500 12px var(--mono);fill:var(--mut)}
+.gps .sg{font:500 12px var(--mono);fill:var(--teal-l)}
+/* G */
+.qs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.qs .qc{perspective:900px;min-height:150px}
+.qs .qi{position:relative;height:100%;min-height:150px;transition:transform .8s var(--ease);transform-style:preserve-3d}
+.qs .qc.on .qi{transform:rotateY(180deg)}
+.qs .qf,.qs .qb{position:absolute;inset:0;border-radius:18px;padding:20px;backface-visibility:hidden;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.qs .qf{background:#161616;border:1px solid #2a2a2a}
+.qs .qf b{font:800 clamp(17px,1.7vw,21px)/1.2 var(--disp)}
+.qs .qf small{font:500 12px var(--mono);color:var(--red)}
+.qs .qb{background:var(--orange);color:#fff;transform:rotateY(180deg)}
+.qs .qb small{font:500 12px/1.3 var(--mono);opacity:.85}
+.qs .qb b{font:800 clamp(18px,1.8vw,23px)/1.2 var(--disp)}
+@media(max-width:820px){.qs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.qs{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -68,50 +68,49 @@
 
 <section class="band" style="padding-top:130px"><div class="wrap">
 <h1 class="disp" style="font-size:clamp(34px,4.4vw,60px)">Opciones de gráfico<span class="dot"></span></h1>
-<p class="opt-p" style="margin-top:16px">Página de prueba, no es parte del sitio. Elige una (o dos: una para la Sesión y otra para el Programa). Todos los números son de ejemplo.</p>
+<p class="opt-p" style="margin-top:16px">Página de prueba, no es parte del sitio. El D ya va en el Programa. Para la Sesión, elige entre E, F y G. Todos los números son de ejemplo.</p>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap">
-<div class="opt-h"><b>A</b><h2 class="disp">Los 100 que te escriben</h2></div>
-<p class="opt-p">Muestra dónde se traba tu venta. La que está hoy en la vista previa de la Sesión.</p>
-<div class="cien" id="cien"><span class="cap">de cada 100 personas que te escriben</span></div>
+<div class="opt-h"><b>D</b><h2 class="disp">Así funciona tu canal de venta</h2></div>
+<p class="opt-p">Elegido para la página del Programa. Ya está puesto ahí.</p>
+<div class="canal" id="canal"><span class="cap">tu canal de venta, paso a paso</span></div>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap">
-<div class="opt-h"><b>B</b><h2 class="disp">Montaña rusa contra línea pareja</h2></div>
-<p class="opt-p">Muestra el beneficio: ventas recurrentes y predecibles. Se cambia sola, o con el botón.</p>
-<div class="box ride" id="ride"><span class="cap">tus ventas de los últimos 12 meses</span>
-<div class="tg" role="group" aria-label="Ver"><button type="button" data-k="0" class="on">Sin canal</button><button type="button" data-k="1" class="ok">Con tu canal</button></div>
+<div class="opt-h"><b>E</b><h2 class="disp">Vender a ciegas</h2></div>
+<p class="opt-p">Para la Sesión. Sin canal, tus números están en niebla y solo tienes preguntas. Con tu canal, la niebla se va: ves de dónde vienen, cuánto llevas y qué cambiar.</p>
+<div class="box fog blind" id="fog"><span class="cap">tu negocio este mes</span>
+<div class="tg" role="group" aria-label="Ver"><button type="button" class="on">Sin canal</button><button type="button" class="ok">Con tu canal</button></div>
+<div class="stage">
+<div class="kp"><small>Personas nuevas esta semana</small><b>42</b><span>31 llegaron por anuncios</span></div>
+<div class="kp"><small>Ventas del mes</small><b>9 de 12</b><div class="pb"><i></i></div></div>
+<div class="kp"><small>Lo que más se vende</small><b>Plan anual</b><span>Te deja más y cierra más fácil</span></div>
+<div class="kp"><small>Qué cambiar esta semana</small><b>Responder en 5 min</b><span>14 personas esperaron más de un día</span></div>
+<div class="q" aria-hidden="true"><p>¿De dónde vino esta venta?</p><p>¿Funciona lo que estoy haciendo?</p><p>¿Qué hago el próximo mes?</p></div>
+</div>
+<p class="say" aria-live="polite">Vendes, pero a ciegas.</p>
+</div>
+<p class="cien-note">Números de ejemplo.</p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<div class="opt-h"><b>F</b><h2 class="disp">Dar vueltas o ir directo</h2></div>
+<p class="opt-p">Para la Sesión. Sin canal pruebas cosas y das vueltas sin llegar. Con tu canal es como un GPS: sabes dónde estás, hacia dónde vas y qué ajustar en el camino.</p>
+<div class="box gps" id="gps"><span class="cap">de hoy a tu meta</span>
+<div class="tg" role="group" aria-label="Ver"><button type="button" class="on">Sin canal</button><button type="button" class="ok">Con tu canal</button></div>
 <svg aria-hidden="true"></svg>
 <p class="say" aria-live="polite"></p>
 </div>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap">
-<div class="opt-h"><b>C</b><h2 class="disp">Calculadora: el dinero que se fue</h2></div>
-<p class="opt-p">El visitante mueve dos barras y ve su propio número. Impacto personal.</p>
-<div class="box calc"><span class="cap">haz la cuenta con tu negocio</span>
-<div class="duo">
-<div>
-<label for="cm">¿Cuántas personas te escriben o preguntan al mes?</label>
-<div class="row2"><input type="range" id="cm" min="10" max="500" step="10" value="60"><output id="om">60</output></div>
-<label for="cv">¿Cuánto vale una venta, en dólares?</label>
-<div class="row2"><input type="range" id="cv" min="20" max="3000" step="10" value="300"><output id="ov">300</output></div>
-<label for="cc">¿De cada 10 que preguntan, cuántos te compran?</label>
-<div class="row2"><input type="range" id="cc" min="0" max="9" step="1" value="1"><output id="oc">1</output></div>
+<div class="opt-h"><b>G</b><h2 class="disp">Tus preguntas, respondidas</h2></div>
+<p class="opt-p">Para la Sesión. Las preguntas que hoy te quitan el sueño se voltean una a una y aparece la respuesta que te da tu canal.</p>
+<div class="box"><span class="cap">lo que hoy no sabes, y tu canal sí</span>
+<div class="qs" id="qs"></div>
 </div>
-<div class="res" aria-live="polite"><span>Dinero que tocó tu puerta y se fue, cada mes</span><b id="rm">USD 0</b><i id="ry"></i></div>
-</div>
-</div>
-</div></section>
-
-<section class="band" style="padding-top:0"><div class="wrap">
-<div class="opt-h"><b>D</b><h2 class="disp">Así funciona tu canal de venta</h2></div>
-<p class="opt-p">Nueva. Ilustra lo que me contaste: elegimos el producto, lo ordenamos, le ponemos anuncios y un proceso con WhatsApp, IA, CRM y closer. Abajo, de cero a ventas en 90 días.</p>
-<div class="box flow" id="flow"><span class="cap">tu canal de venta, paso a paso</span>
-<div class="rail"></div>
-<div class="mo"></div>
-</div>
+<p class="cien-note">Respuestas de ejemplo.</p>
 </div></section>
 
 <footer class="foot"><div class="wrap">
@@ -119,112 +118,65 @@
 <ul><li>Página de prueba de gráficos</li></ul>
 </div></footer>
 
-<script src="js/cien.js"></script>
+<script src="js/canal.js"></script>
 <script src="js/ui.js"></script>
 <script>
 {
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const seen = (el, fn) => { const o = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { o.disconnect(); fn(); } }, { threshold: .35 }); o.observe(el); };
+function toggler(box, set) {
+  const b = [...box.querySelectorAll('.tg button')]; let k = 0, auto = 0;
+  const go = n => { k = n; b.forEach((x, i) => x.classList.toggle('on', i === n)); set(n); };
+  b.forEach((x, i) => x.addEventListener('click', () => { clearInterval(auto); go(i); }));
+  go(0);
+  seen(box, () => { setTimeout(() => go(1), 1600); if (!reduce) auto = setInterval(() => go(1 - k), 4800); });
+}
+Canal(document.getElementById('canal'));
 
-/* A */
-Cien(document.getElementById('cien'), {
-  pasos: [
-    { n: 100, t: 'personas te escriben' },
-    { n: 55, t: 'reciben respuesta a tiempo', cae: '45 se cansaron de esperar' },
-    { n: 22, t: 'reciben seguimiento', cae: '33 nadie les volvió a escribir' },
-    { n: 8, t: 'te compran', cae: '14 se enfriaron' }
-  ],
-  final: '92 le compraron a otro'
-});
+/* E */
+{ const box = document.getElementById('fog'), say = box.querySelector('.say');
+  toggler(box, n => { box.classList.toggle('blind', !n); say.textContent = n ? 'Sabes qué pasa, hacia dónde vas y qué cambiar.' : 'Vendes, pero a ciegas.'; }); }
 
-/* B */
-{
-  const box = document.getElementById('ride'), svg = box.querySelector('svg'), say = box.querySelector('.say');
-  const btns = [...box.querySelectorAll('.tg button')];
-  const M = ['E','F','M','A','M','J','J','A','S','O','N','D'];
-  const sets = [[7,11,4,12,5,3,10,6,4,13,5,8],[6,6.5,7.2,7.8,8.4,9,9.6,10.2,10.8,11.4,12,12.6]];
-  const msg = ['Un mes bien, otro mal. Nunca sabes cómo va a cerrar.', 'Cada mes un poco más. Y sabes cuánto vas a vender.'];
-  const col = ['#ff6b5e', '#ff4419'];
-  let cur = sets[0].slice(), k = 0, anim = 0, auto = 0;
-  function draw() {
+/* F */
+{ const box = document.getElementById('gps'), svg = box.querySelector('svg'), say = box.querySelector('.say');
+  let k = 0, anim = 0;
+  function draw(p) {
     const W = svg.clientWidth, H = svg.clientHeight; if (!W) return;
-    const l = 26, b = 24, t = 8, max = 14;
-    const x = i => l + (W - l - 8) * i / 11, y = v => t + (H - t - b) * (1 - v / max);
-    const pts = cur.map((v, i) => [x(i), y(v)]);
-    const d = 'M' + pts.map(p => p.map(n => n.toFixed(1)).join(',')).join(' L');
-    let s = '';
-    [0, .5, 1].forEach(f => s += `<line class="gl" x1="${l}" x2="${W}" y1="${t + (H - t - b) * f}" y2="${t + (H - t - b) * f}"/>`);
-    s += M.map((m, i) => `<text class="ax" x="${x(i)}" y="${H - 4}" text-anchor="middle">${m}</text>`).join('');
-    s += `<path class="ar" d="${d} L${x(11)},${H - b} L${x(0)},${H - b} Z" fill="${k ? 'rgba(255,68,25,.14)' : 'rgba(255,107,94,.08)'}"/>`;
-    s += `<path class="ln" d="${d}" stroke="${col[k]}"/>`;
-    s += pts.map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="4.5" fill="${col[k]}"/>`).join('');
+    const a = [W * .07, H * .78], z = [W * .9, H * .2];
+    let pts = [];
+    if (!k) { for (let i = 0; i <= 160; i++) { const t = i / 160; pts.push([a[0] + (W * .55) * t + Math.sin(t * 19) * W * .09, a[1] - H * .35 * t + Math.cos(t * 13) * H * .2]); } }
+    else { pts = [a, [W * .32, a[1]], [W * .32, H * .5], [W * .62, H * .5], [W * .62, z[1]], z]; }
+    let d = 'M' + pts.map(q => q.map(v => v.toFixed(1)).join(',')).join(' L');
+    let s = `<path class="road" d="M${a} L${z}"/>`;
+    s += `<path class="pth" d="${d}" stroke="${k ? '#ff4419' : '#ff6b5e'}" pathLength="1" stroke-dasharray="1" stroke-dashoffset="${1 - p}"/>`;
+    s += `<circle cx="${a[0]}" cy="${a[1]}" r="9" fill="#fff"/><text class="lb" x="${a[0]}" y="${a[1] + 30}" text-anchor="middle">Hoy</text>`;
+    s += `<path d="M${z[0]},${z[1] + 18} V${z[1] - 22} l22,8 -22,8" fill="#ff4419" stroke="#ff4419" stroke-width="3" stroke-linejoin="round"/><text class="lb" x="${z[0]}" y="${z[1] + 40}" text-anchor="middle">Tu meta</text>`;
+    if (k) [[W * .32, a[1], 'Ajuste: oferta más clara'], [W * .62, H * .5, 'Ajuste: responder más rápido']].forEach(q => { if (p > .3) s += `<circle cx="${q[0]}" cy="${q[1]}" r="6" fill="#7fd1c2"/><text class="sg" x="${q[0] + 12}" y="${q[1] - 12}">${q[2]}</text>`; });
+    else if (p > .9) s += `<text class="sm" x="${W * .5}" y="${H * .1}" text-anchor="middle">¿Anuncios? ¿Otra red? ¿Bajo el precio?</text>`;
     svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.innerHTML = s;
   }
-  function go(n) {
-    k = n; btns.forEach((x, i) => x.classList.toggle('on', i === n)); say.textContent = msg[n];
-    const from = cur.slice(), to = sets[n], t0 = performance.now();
-    cancelAnimationFrame(anim);
-    if (reduce) { cur = to.slice(); draw(); return; }
-    const step = t => { const p = Math.min(1, (t - t0) / 1100), e = 1 - (1 - p) ** 3; cur = from.map((v, i) => v + (to[i] - v) * e); draw(); if (p < 1) anim = requestAnimationFrame(step); };
-    anim = requestAnimationFrame(step);
+  function play(n) {
+    k = n; say.textContent = n ? 'Sabes dónde estás, hacia dónde vas y qué ajustar.' : 'Pruebas de todo, das vueltas y no llegas.';
+    cancelAnimationFrame(anim); if (reduce) { draw(1); return; }
+    const t0 = performance.now(); const st = t => { const p = Math.min(1, (t - t0) / 2200); draw(p); if (p < 1) anim = requestAnimationFrame(st); }; anim = requestAnimationFrame(st);
   }
-  btns.forEach((x, i) => x.addEventListener('click', () => { clearInterval(auto); go(i); }));
-  const ro = new ResizeObserver(draw); ro.observe(svg);
-  say.textContent = msg[0];
-  seen(box, () => { if (!reduce) auto = setInterval(() => go(1 - k), 3600); setTimeout(() => go(1), 1400); });
-}
+  const ro = new ResizeObserver(() => draw(1)); ro.observe(svg);
+  toggler(box, play); }
 
-/* C */
-{
-  const $ = id => document.getElementById(id);
-  const fmt = n => 'USD ' + Math.round(n).toLocaleString('es-CO');
-  const upd = () => {
-    const m = +$('cm').value, v = +$('cv').value, c = +$('cc').value;
-    $('om').textContent = m; $('ov').textContent = v; $('oc').textContent = c;
-    const lost = m * (10 - c) / 10 * v;
-    $('rm').textContent = fmt(lost);
-    $('ry').textContent = 'En un año: ' + fmt(lost * 12) + '. No todos iban a comprar, pero con un canal que responde y hace seguimiento, muchos más sí.';
-  };
-  ['cm', 'cv', 'cc'].forEach(id => $(id).addEventListener('input', upd)); upd();
-}
-
-/* D */
-{
-  const box = document.getElementById('flow'), rail = box.querySelector('.rail'), mo = box.querySelector('.mo');
-  const S = [
-    ['1', 'Tu producto estrella', 'Elegimos el que más deja y más se vende.'],
-    ['2', 'Una oferta clara', 'Que se entienda en 5 segundos.'],
-    ['3', 'Anuncios', 'Gente nueva te conoce cada día.'],
-    ['4', 'WhatsApp que responde', 'Al instante, de día y de noche.', 'IA'],
-    ['5', 'CRM y closer', 'Seguimiento a cada persona hasta cerrar.'],
-    ['$', 'Ventas cada mes', 'Recurrentes y predecibles.']
+/* G */
+{ const Q = [
+    ['¿De dónde vino esta venta?', '31 de anuncios, 8 de referidos'],
+    ['¿Por qué este mes vendí menos?', '14 personas esperaron respuesta más de un día'],
+    ['¿Dónde pongo mi dinero?', 'En el anuncio que trae clientes a USD 12'],
+    ['¿Cuánto voy a vender?', 'Este mes vas camino a 12 ventas'],
+    ['¿Qué hago esta semana?', 'Llamar a 23 que preguntaron y no compraron'],
+    ['¿Funciona lo que estoy haciendo?', 'Sí: 4 ventas más que el mes pasado']
   ];
-  const esc = s => s.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  rail.innerHTML = S.map(s => `<div class="nd">${s[3] ? `<em class="ia">${s[3]}</em>` : ''}<div class="c">${s[0]}</div><div><b>${esc(s[1])}</b><span>${esc(s[2])}</span></div></div>`).join('');
-  const P = [['Mes 1', 'Armamos el canal', 0.12], ['Mes 2', 'Primeras ventas del canal', 0.5], ['Mes 3', 'Ventas que se repiten', 1]];
-  mo.innerHTML = P.map(p => `<div><small>${p[0]}</small><span class="bar"><i data-w="${p[2] * 100}%"></i></span><b>${p[1]}</b></div>`).join('');
-  const nds = [...rail.querySelectorAll('.nd')];
-  function lightUp() {
-    nds.forEach((n, i) => setTimeout(() => n.classList.add('on'), reduce ? 0 : i * 450));
-    mo.querySelectorAll('i').forEach((b, i) => setTimeout(() => b.style.width = b.dataset.w, reduce ? 0 : nds.length * 450 + i * 500));
-    if (!reduce) setTimeout(stream, nds.length * 450);
-  }
-  function stream() {
-    if (matchMedia('(max-width:820px)').matches) { setTimeout(stream, 1500); return; }
-    const r = rail.getBoundingClientRect(), x0 = nds[0].offsetLeft + nds[0].offsetWidth / 2, x1 = nds[5].offsetLeft + nds[5].offsetWidth / 2;
-    const pk = document.createElement('i'); pk.className = 'pk'; rail.appendChild(pk);
-    const t0 = performance.now(), dur = 3200;
-    const mv = t => {
-      const p = (t - t0) / dur;
-      if (p >= 1) { pk.remove(); const c = nds[5]; c.classList.remove('hit'); void c.offsetWidth; c.classList.add('hit'); setTimeout(() => c.classList.remove('hit'), 500); return; }
-      pk.style.left = (x0 + (x1 - x0) * p - 7) + 'px';
-      const near = Math.round(p * 5); nds.forEach((n, i) => i < 5 && n.classList.toggle('hit', i === near && Math.abs(p * 5 - near) < .12));
-      requestAnimationFrame(mv);
-    };
-    requestAnimationFrame(mv);
-    setTimeout(stream, 900);
-  }
-  seen(box, lightUp);
+  const el = document.getElementById('qs');
+  el.innerHTML = Q.map(q => `<div class="qc"><div class="qi"><div class="qf"><small>Sin canal</small><b>${q[0]}</b></div><div class="qb"><small>Tu canal te dice</small><b>${q[1]}</b></div></div></div>`).join('');
+  const cds = [...el.children];
+  cds.forEach(c => c.addEventListener('click', () => c.classList.toggle('on')));
+  seen(el, () => cds.forEach((c, i) => setTimeout(() => c.classList.add('on'), reduce ? 0 : 900 + i * 700)));
 }
 }
 </script>
