@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sesión de Claridad</title>
-<meta name="claude:search" content="Página de venta oscura de la Sesión de Claridad de People Marketing: te creamos un canal de venta digital que vende todos los meses. Un gráfico animado muestra 100 puntos, las personas que te escriben, que se van cayendo en cada paso hasta que solo 8 compran. Sigue una cinta naranja de dolores, lo que cuesta no hacer nada, un antes y después, tarjetas con la agenda, la ficha y el precio, pasos, el programa y preguntas. El botón abre un formulario de tres pasos que lleva al pago.">
+<meta name="claude:search" content="Página de venta oscura de la Sesión de Claridad de People Marketing: te creamos un canal de venta digital que vende todos los meses. Un gráfico animado muestra ideas revueltas que solas se ordenan en 6 pasos conectados, mientras una línea de ventas pasa de subir y bajar a crecer mes a mes. Sigue una cinta naranja de dolores, lo que cuesta no hacer nada, un antes y después, tarjetas con la agenda, la ficha y el precio, pasos, el programa y preguntas. El botón abre un formulario de tres pasos que lleva al pago.">
 <meta name="description" content="Te creamos un canal de venta digital que vende todos los meses. Empieza con una Sesión de Claridad de 60 minutos: USD 97, descontables del programa.">
 <link rel="icon" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -33,7 +33,7 @@
 <span class="micro">USD 97 · 60 min · videollamada</span>
 </div>
 </div>
-<div><div class="cien" id="cien" role="img" aria-label="Ejemplo: de cada 100 personas que te escriben, 55 reciben respuesta a tiempo, 22 reciben seguimiento y solo 8 te compran. 92 le compran a otro."><span class="cap">de cada 100 personas que te escriben</span></div><p class="cien-note">Ejemplo de un negocio sin canal de venta. En tu sesión lo medimos con tus números.</p></div>
+<div><div class="cabeza" id="cabeza" role="img" aria-label="Hoy: muchas ideas revueltas como TikTok, IA, agencias y cursos, y ventas que suben y bajan. Con tu canal: todo se ordena en 6 pasos, de tu producto a la venta, y las ventas suben mes a mes."><span class="cap">lo que tienes en la cabeza</span></div>
 </div>
 </div>
 </div></section>
@@ -266,7 +266,7 @@
 </form>
 </div>
 
-<script src="js/cien.js"></script>
+<script src="js/cabeza.js"></script>
 <script src="js/video.js"></script>
 <script src="js/ui.js"></script>
 <script>
@@ -278,15 +278,7 @@ const CONFIG = {
   VIDEO_URL: ""     // Link embebible de YouTube, ej. https://www.youtube.com/embed/XXXX (vacío = se oculta)
 };
 
-Cien(document.getElementById('cien'), {
-  pasos: [
-    { n: 100, t: 'personas te escriben' },
-    { n: 55, t: 'reciben respuesta a tiempo', cae: '45 se cansaron de esperar' },
-    { n: 22, t: 'reciben seguimiento', cae: '33 nadie les volvió a escribir' },
-    { n: 8, t: 'te compran', cae: '14 se enfriaron' }
-  ],
-  final: '92 le compraron a otro'
-});
+Cabeza(document.getElementById('cabeza'));
 
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const scrim = $('#scrim'), form = $('#form'), nav = $('#nav'), back = $('#back'), next = $('#next');
