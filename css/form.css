@@ -1,0 +1,80 @@
+/* Estilos del formulario de 4 pasos (copiados de site.css, solo dentro de .scrim) */
+.scrim{color-scheme:dark;--bg:#0c0c0c;--line:#262626;--ink:#0c0c0c;--w:#fff;--mut:#a3a3a3;--orange:#ff4419;--orange-h:#ff6a42;--red:#ff6b5e;--sans:'Inter','Helvetica Neue',Helvetica,Arial,sans-serif;--disp:'Montserrat','Helvetica Neue',Helvetica,Arial,sans-serif;--mono:ui-monospace,Menlo,monospace;--ease:cubic-bezier(.2,.7,.2,1);--r:28px;font:17px/1.55 var(--sans)}
+.scrim .ico{width:20px;height:20px;flex:none;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.scrim .modal h3,.scrim .btn{font-family:var(--disp)}
+.scrim .btn{--x:0px;--y:0px;position:relative;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:60px;padding:0 30px;border-radius:999px;border:0;background:var(--orange);color:#fff;font:800 17px/1.2 var(--sans);text-decoration:none;cursor:pointer;transform:translate(var(--x),var(--y));transition:transform .25s var(--ease),background .2s,box-shadow .3s}
+.scrim .btn:hover{background:var(--orange-h);box-shadow:0 12px 40px -8px rgba(255,68,25,.6)}
+.scrim .btn:active{transform:translate(var(--x),var(--y)) scale(.97)}
+.scrim .btn .arw{width:34px;height:34px;border-radius:50%;background:#fff;color:var(--orange);display:grid;place-items:center;margin-right:-14px;transition:transform .25s var(--ease)}
+.scrim .btn:hover .arw{transform:rotate(-45deg)}
+.scrim .btn.w{background:#fff;color:var(--ink)}
+.scrim .btn.w .arw{background:var(--orange);color:#fff}
+.scrim .btn.line{background:transparent;color:var(--w);box-shadow:inset 0 0 0 1.5px #3a3a3a}
+.scrim .btn.line:hover{box-shadow:inset 0 0 0 1.5px #fff}
+.scrim .btn.sm{min-height:46px;padding:0 22px;font-size:15px}
+.scrim .btn:focus-visible,.scrim button:focus-visible,.scrim input:focus-visible,.scrim textarea:focus-visible,.scrim .opt:focus-within,.scrim summary:focus-visible{outline:2px solid var(--orange);outline-offset:3px}
+.scrim{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.6);backdrop-filter:blur(8px);display:none;align-items:flex-end;justify-content:center}
+.scrim.on{display:flex}
+.scrim .modal{background:#141414;border:1px solid #2c2c2c;width:100%;max-width:640px;max-height:100%;overflow:auto;border-radius:var(--r) var(--r) 0 0;padding:26px clamp(20px,4vw,40px) 30px;animation:up .4s var(--ease);color:#fff}
+@keyframes up{from{transform:translateY(30px);opacity:0}to{transform:none;opacity:1}}
+.scrim .mtop{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:22px}
+.scrim .prog{display:flex;gap:6px;flex:1;align-items:center}
+.scrim .prog i{height:4px;flex:1;border-radius:999px;background:#2e2e2e;transition:background .3s}
+.scrim .prog i.on{background:var(--orange)}
+.scrim .x{width:44px;height:44px;border-radius:50%;border:1px solid #2e2e2e;background:transparent;color:#fff;cursor:pointer;display:grid;place-items:center;flex:none}
+.scrim .modal h3{font-size:clamp(26px,3.4vw,36px);font-weight:800;letter-spacing:-.04em;line-height:1}
+.scrim .modal .hint{margin-top:10px;color:var(--mut);font-size:16px}
+.scrim .fields{display:flex;flex-direction:column;gap:20px;margin-top:24px}
+.scrim .f label,.scrim .f legend{display:block;font-weight:700;font-size:15px;margin-bottom:10px;padding:0}
+.scrim .f fieldset{border:0;margin:0;padding:0}
+.scrim .f input,.scrim .f textarea{width:100%;font:16px/1.4 var(--sans);padding:15px 16px;border:1px solid #333;border-radius:12px;background:#0e0e0e;color:#fff}
+.scrim .f input::placeholder{color:#6b6b6b}
+.scrim .f textarea{min-height:90px;resize:vertical}
+.scrim .f label small{font-weight:400;color:var(--mut)}
+.scrim .f input:focus,.scrim .f textarea:focus{border-color:var(--orange);outline:none}
+.scrim .opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.scrim .opt{position:relative;display:flex;align-items:center;gap:10px;min-height:50px;padding:10px 14px;border:1px solid #333;border-radius:14px;cursor:pointer;font-size:15px;line-height:1.3;transition:border-color .2s,background .2s}
+.scrim .opt:hover{border-color:#555}
+.scrim .opt input{position:absolute;opacity:0;pointer-events:none}
+.scrim .opt::before{content:"";flex:none;width:18px;height:18px;border-radius:50%;border:2px solid #555;transition:all .2s}
+.scrim .opt.chk::before{border-radius:5px}
+.scrim .opt:has(input:checked){border-color:var(--orange);background:rgba(255,68,25,.1)}
+.scrim .opt:has(input:checked)::before{border-color:var(--orange);background:var(--orange);box-shadow:inset 0 0 0 3px #141414}
+.scrim .err{color:var(--red);font-size:14px;margin-top:6px;display:none}
+.scrim .f.bad .err{display:block}
+.scrim .f.bad input,.scrim .f.bad textarea,.scrim .f.bad .opt{border-color:var(--red)}
+.scrim .mact{display:flex;gap:12px;justify-content:space-between;align-items:center;margin-top:28px;flex-wrap:wrap}
+.scrim .note{margin-top:16px;font-size:14px;color:var(--mut)}
+@media(min-width:720px){.scrim{align-items:center;padding:24px}.scrim .modal{border-radius:var(--r)}}
+.scrim .pstep{font:500 12px/1 var(--mono);letter-spacing:.04em;color:var(--mut);white-space:nowrap;text-transform:uppercase}
+.scrim .fields{counter-reset:q;gap:26px;margin-top:26px}
+.scrim .fields>.f{counter-increment:q;padding-top:22px;border-top:1px solid #232323}
+.scrim .fields>.f:first-child{border-top:0;padding-top:0}
+.scrim .f>label,.scrim .f legend{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;font:700 17px/1.3 var(--disp);letter-spacing:-.01em;margin-bottom:12px;color:#fff}
+.scrim .f>label::before,.scrim .f legend::before{content:counter(q,decimal-leading-zero);font:500 12px/1 var(--mono);color:var(--orange);padding:5px 7px;border:1px solid rgba(255,68,25,.4);border-radius:6px;transform:translateY(-2px)}
+.scrim .f legend small{flex-basis:100%;font:400 14px/1.3 var(--sans);color:var(--mut);letter-spacing:0;padding-left:44px}
+.scrim .f input,.scrim .f textarea{border-color:#2e2e2e;background:#0b0b0b;transition:border-color .2s,box-shadow .2s}
+.scrim .f input:hover,.scrim .f textarea:hover{border-color:#444}
+.scrim .f input:focus,.scrim .f textarea:focus{border-color:var(--orange);box-shadow:0 0 0 4px rgba(255,68,25,.16)}
+.scrim .f .opt{display:flex;align-items:center;gap:12px;min-height:56px;margin:0;padding:12px 16px;border:1px solid #2e2e2e;border-radius:14px;background:#0f0f0f;font:500 15px/1.3 var(--sans);color:#e9e9e9;transition:border-color .2s,background .2s,transform .15s}
+.scrim .f .opt:hover{border-color:#4a4a4a;background:#161616}
+.scrim .f .opt:active{transform:scale(.98)}
+.scrim .f .opt::before{width:20px;height:20px;border:2px solid #4a4a4a;background:transparent center/12px no-repeat}
+.scrim .f .opt[data-lv]::after{content:attr(data-lv);margin-left:auto;font:800 14px/1 var(--disp);letter-spacing:.06em;color:#4f4f4f;transition:color .2s}
+.scrim .f .opt:has(input:checked){border-color:var(--orange);background:rgba(255,68,25,.1);color:#fff}
+.scrim .f .opt:has(input:checked)::before{border-color:var(--orange);background-color:var(--orange);box-shadow:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E")}
+.scrim .f .opt[data-lv]:has(input:checked)::after{color:#ffd23f}
+.scrim .f .opt:focus-within{outline:2px solid var(--orange);outline-offset:2px}
+.scrim .opts.pills{display:flex;flex-wrap:wrap;gap:8px}
+.scrim .opts.pills .opt{min-height:46px;padding:10px 16px 10px 12px;border-radius:999px}
+.scrim .f.bad .opt{border-color:var(--red)}
+@media(max-width:560px){.scrim .opts.pills{display:flex}.scrim .f legend small{padding-left:0}}
+.scrim .btn.wa{background:#25d366;color:#0b2b17;gap:10px}
+.scrim .btn.wa .ico{width:22px;height:22px}
+.scrim [hidden]{display:none!important}
+.scrim .price{display:flex;align-items:center;gap:22px;margin-top:22px;padding:22px;border-radius:20px;background:var(--orange);color:#fff}
+.scrim .price b{flex:none;display:flex;align-items:flex-start;gap:4px;font:800 52px/1 var(--disp);letter-spacing:-.05em;white-space:nowrap}
+.scrim .price b small{font-size:.3em;letter-spacing:.02em;font-weight:700;margin-top:.35em;opacity:.85}
+.scrim .price ul{list-style:none;margin:0;padding:0 0 0 22px;border-left:1px solid rgba(255,255,255,.35);font-size:15px;line-height:1.45}
+.scrim .price li::before{content:"✓ ";font-weight:700}
+@media(max-width:480px){.scrim .price{flex-direction:column;align-items:flex-start}.scrim .price ul{border-left:0;padding-left:0}}
