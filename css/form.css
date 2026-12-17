@@ -78,3 +78,14 @@
 .scrim .price ul{list-style:none;margin:0;padding:0 0 0 22px;border-left:1px solid rgba(255,255,255,.35);font-size:15px;line-height:1.45}
 .scrim .price li::before{content:"✓ ";font-weight:700}
 @media(max-width:480px){.scrim .price{flex-direction:column;align-items:flex-start}.scrim .price ul{border-left:0;padding-left:0}}
+/* video poster (VideoSlot) en diseño claro */
+.vposter{position:relative;aspect-ratio:16/9;border-radius:20px;overflow:hidden;background:#111;margin:0 0 24px;color:#fff}
+.vposter img{position:absolute;right:0;top:0;width:52%;height:100%;object-fit:cover;object-position:50% 20%}
+.vposter .vgrad{position:absolute;inset:0;background:linear-gradient(90deg,#111 48%,rgba(17,17,17,.6) 60%,transparent 80%)}
+.vposter .vplay{position:absolute;left:clamp(18px,3vw,36px);top:clamp(18px,3vw,36px);width:clamp(56px,8vw,88px);aspect-ratio:1;border-radius:50%;border:0;background:#ff4419;display:grid;place-items:center;cursor:pointer;box-shadow:0 0 0 10px rgba(255,68,25,.25)}
+.vposter .vplay svg{width:42%;fill:#fff;margin-left:8%}
+.vposter .vlab{position:absolute;left:clamp(18px,3vw,36px);bottom:clamp(16px,3vw,32px);display:flex;flex-direction:column;gap:6px}
+.vposter .vlab b{font:800 clamp(18px,3vw,34px)/1.1 Montserrat,Helvetica,Arial,sans-serif;max-width:12em}
+.vposter .vlab small{font:500 13px Inter,Helvetica,Arial,sans-serif;color:#ddd}
+.vposter .vsoon{position:absolute;right:12px;top:12px;font:500 11px Inter,Helvetica,Arial,sans-serif;background:rgba(0,0,0,.6);border:1px solid #444;border-radius:999px;padding:6px 10px;color:#ddd}
+.vid iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:20px}
