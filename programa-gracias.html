@@ -147,7 +147,8 @@ details p{color:var(--mut);padding:0 0 18px}
 .scrim .calmodal{max-width:900px}#calf iframe{width:100%;height:min(70vh,640px);border:0;border-radius:16px;background:#fff}
 @media(max-width:760px){.nx{grid-template-columns:1fr}.top .chip2 span{display:none}.prg div{font-size:13px}.prg div b{font-size:14px}}
 </style>
-<link rel="stylesheet" href="css/form.css?v=3"></head><body>
+<link rel="stylesheet" href="css/form.css?v=3"><link rel="stylesheet" href="css/fotos.css?v=1">
+</head><body>
 <header class="top"><div class="wrap"><a href="index.html" aria-label="People Marketing, inicio"><img src="assets/logo-people.png" alt="People Marketing" width="67" height="30"></a>
 <div class="chip2"><img src="assets/david-sq.jpg" alt="" width="34" height="34"><span><b>David</b> · consultor de ventas</span></div></div></header>
 <main class="sec" style="padding-top:clamp(36px,5vw,72px)"><div class="wrap">
@@ -171,7 +172,7 @@ details p{color:var(--mut);padding:0 0 18px}
 <a class="btn wa" id="sbtn" href="#" target="_blank" rel="noopener">Escribir por WhatsApp <span class="ar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div></div></section>
 <footer class="foot"><div class="wrap"><img src="assets/logo-people.png" alt="People Marketing" width="63" height="28">
 <span><a href="https://wa.me/573151870356">WhatsApp +57 315 187 0356</a> · <a href="mailto:info@peoplemarketing.us">info@peoplemarketing.us</a> · Tampa, FL</span></div></footer>
-<script src="js/video.js?v=2"></script>
+<script src="js/video.js?v=3"></script>
 <script>
 {
 /* ===== Configuración: cambia solo estos valores ===== */
@@ -184,7 +185,7 @@ const wa = t => 'https://wa.me/573151870356?text=' + encodeURIComponent(t);
 document.getElementById('abtn').href = CONFIG.ARRANQUE_URL || wa('Hola David, ya pagué el programa. Quiero agendar mi sesión de arranque.');
 document.getElementById('gbtn').href = CONFIG.GRUPO_URL || wa('Hola David, ya pagué el programa. Agrégame al grupo de WhatsApp, por favor.');
 document.getElementById('sbtn').href = wa('Hola David, tengo una pregunta sobre el programa.');
-VideoSlot(document.getElementById('video'), CONFIG.VIDEO_URL, { title: 'Bienvenido al programa', sub: 'David · 2 min' });
+VideoSlot(document.getElementById('video'), CONFIG.VIDEO_URL, { title: 'Bienvenido al programa', sub: 'David · 2 min', thumb: 'assets/video-gracias-programa.jpg' });
 }
 </script>
 </body>

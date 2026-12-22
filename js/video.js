@@ -7,7 +7,8 @@ window.VideoSlot = function (el, url, opt) {
   if (!url && !demo) return false;
   el.hidden = false;
   el.classList.add('vposter');
-  el.innerHTML = '<img src="assets/david-video.jpg" alt=""><span class="vgrad"></span>' +
+  if (opt.thumb) el.classList.add('vthumb');
+  el.innerHTML = '<img src="' + (opt.thumb || 'assets/david-video.jpg') + '" alt=""><span class="vgrad"></span>' +
     '<button type="button" class="vplay" aria-label="Ver video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></button>' +
     '<span class="vlab"><b></b><small></small></span>' + (url ? '' : '<span class="vsoon">Vista previa · aquí va tu video</span>');
   el.querySelector('.vlab b').textContent = opt.title || 'Mensaje de David';
@@ -16,7 +17,7 @@ window.VideoSlot = function (el, url, opt) {
     const f = document.createElement('iframe');
     f.src = url + (url.includes('?') ? '&' : '?') + 'autoplay=1';
     f.title = opt.title || 'Video'; f.allow = 'autoplay; accelerometer; encrypted-media; picture-in-picture'; f.allowFullscreen = true;
-    el.classList.remove('vposter'); el.innerHTML = ''; el.appendChild(f);
+    el.classList.remove('vposter', 'vthumb'); el.innerHTML = ''; el.appendChild(f);
   });
   return true;
 };
