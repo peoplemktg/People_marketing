@@ -1,0 +1,31 @@
+/* Fotos de David con diseño de marca (sin retoque) + portada de video */
+.dcard{position:relative;aspect-ratio:4/5;width:100%;max-width:400px;margin-top:8%;isolation:isolate}
+.dcard:before,.dcard:after{display:none!important}
+.dcard .dbg{position:absolute;inset:0;border-radius:28px;overflow:hidden;z-index:-2;
+  background:repeating-linear-gradient(90deg,rgba(255,255,255,.07) 0 10px,transparent 10px 22px),linear-gradient(160deg,#4fb3a1,#2c7366)}
+.dcard .dbg:after{content:"";position:absolute;width:72%;aspect-ratio:1;border-radius:50%;background:#ff4419;left:14%;top:6%}
+.dcard img.dcut.dcut{position:absolute;left:50%;bottom:0;width:auto;height:108%;max-width:none;aspect-ratio:auto;border-radius:0 0 28px 28px;object-fit:contain;transform:translateX(-50%);z-index:-1;
+  -webkit-mask-image:linear-gradient(#000 92%,transparent);mask-image:linear-gradient(#000 92%,transparent)}
+.dcard .chip{position:absolute;display:flex;align-items:center;gap:8px;background:#fff;color:#111;border-radius:14px;padding:10px 14px;font:700 13px/1.2 Montserrat,Helvetica,Arial,sans-serif;box-shadow:0 14px 30px -14px rgba(17,17,17,.45);white-space:nowrap}
+.dcard .chip b{display:block;font-size:20px;color:#ff4419;line-height:1}
+.dcard .chip small{display:block;font:500 12px Inter,Helvetica,Arial,sans-serif;color:#555}
+.dcard .c1{left:-6%;top:44%}
+.dcard .c2{right:-6%;top:64%}
+.dcard .tag{z-index:2}
+@media (max-width:760px){.dcard{max-width:330px;margin:12% auto 0;justify-self:center}.dcard .c1{left:-2%}.dcard .c2{right:-2%}.dcard .chip{padding:8px 12px}.dcard .chip b{font-size:17px}}
+/* animación */
+@media (prefers-reduced-motion:no-preference){
+  .dcard[data-anim] .dbg{transform:scale(.94);opacity:0;transition:transform .7s cubic-bezier(.2,.8,.2,1),opacity .6s}
+  .dcard[data-anim] img.dcut{opacity:0;transform:translate(-50%,28px);transition:transform .9s cubic-bezier(.2,.8,.2,1) .15s,opacity .7s .15s}
+  .dcard[data-anim] .chip{opacity:0;transform:translateY(12px) scale(.96);transition:opacity .5s,transform .5s}
+  .dcard.in .dbg{transform:none;opacity:1}
+  .dcard.in img.dcut{opacity:1;transform:translate(-50%,0)}
+  .dcard.in .c1{opacity:1;transform:none;transition-delay:.55s;animation:dfloat 5s ease-in-out 1.2s infinite}
+  .dcard.in .c2{opacity:1;transform:none;transition-delay:.75s;animation:dfloat 5s ease-in-out 2.4s infinite}
+}
+@keyframes dfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+/* portada de video con imagen diseñada */
+.vposter.vthumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vposter.vthumb .vgrad,.vposter.vthumb .vlab{display:none}
+.vposter.vthumb .vplay{left:50%;top:50%;transform:translate(-50%,-50%);box-shadow:0 0 0 10px rgba(255,255,255,.25),0 10px 30px rgba(0,0,0,.4)}
+.bio .ph.dcard{max-width:340px}@media (max-width:760px){.bio .ph.dcard{margin:14% auto 8px}}

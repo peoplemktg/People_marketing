@@ -147,7 +147,8 @@ details p{color:var(--mut);padding:0 0 18px}
 .scrim .calmodal{max-width:900px}#calf iframe{width:100%;height:min(70vh,640px);border:0;border-radius:16px;background:#fff}
 @media(max-width:760px){.nx{grid-template-columns:1fr}.top .chip2 span{display:none}.prg div{font-size:13px}.prg div b{font-size:14px}}
 </style>
-<link rel="stylesheet" href="css/form.css?v=3"></head><body>
+<link rel="stylesheet" href="css/form.css?v=3"><link rel="stylesheet" href="css/fotos.css?v=2">
+</head><body>
 <header class="top"><div class="wrap"><a href="index.html" aria-label="People Marketing, inicio"><img src="assets/logo-people.png" alt="People Marketing" width="67" height="30"></a>
 <div class="chip2"><img src="assets/david-sq.jpg" alt="" width="34" height="34"><span><b>David</b> · consultor de ventas</span></div></div></header>
 <main class="sec" style="padding-top:clamp(36px,5vw,72px)"><div class="wrap">
@@ -171,7 +172,7 @@ details p{color:var(--mut);padding:0 0 18px}
 <span><a href="https://wa.me/573151870356">WhatsApp +57 315 187 0356</a> · <a href="mailto:info@peoplemarketing.us">info@peoplemarketing.us</a> · Tampa, FL</span></div></footer>
 <div class="scrim" id="calm" role="dialog" aria-modal="true" aria-label="Elige tu horario"><div class="modal calmodal"><div class="mtop"><span class="pstep">Elige tu horario</span><button class="x" type="button" id="calx" aria-label="Cerrar"><svg class="ico" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></button></div><div id="calf"></div></div></div>
 
-<script src="js/video.js"></script>
+<script src="js/video.js?v=3"></script>
 <script>
 {
 /* ===== Configuración: cambia solo estos valores ===== */
@@ -195,7 +196,7 @@ if (CONFIG.CALENDAR_EMBED) {
   m.addEventListener('click', e => { if (e.target === m) shut(); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && m.classList.contains('on')) shut(); });
 }
-VideoSlot(document.getElementById('video'), CONFIG.VIDEO_URL, { title: 'Mira esto antes de tu sesión', sub: 'David · 2 min' });
+VideoSlot(document.getElementById('video'), CONFIG.VIDEO_URL, { title: 'Mira esto antes de tu sesión', sub: 'David · 2 min', thumb: 'assets/video-gracias-sesion.jpg' });
 }
 </script>
 </body>
