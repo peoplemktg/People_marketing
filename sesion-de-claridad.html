@@ -1,162 +1,127 @@
-<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sesión de Claridad</title>
-<meta name="claude:search" content="Página de venta clara, en fondo blanco, de la Sesión de Claridad de People Marketing: en 60 minutos sabes qué frena tus ventas y qué hacer primero. Muestra la Ficha de claridad, una barra con cómo se reparten los 60 minutos, el mapa de venta, el precio y un formulario de 4 pasos para reservar.">
-<meta name="description" content="En 60 minutos sabes qué está frenando tus ventas y qué hacer primero. Sesión de Claridad con David: USD 97, se descuenta del programa si pagas de contado.">
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sesión de Claridad · People Marketing</title>
+<meta name="claude:search" content="Página de venta de la Sesión de Claridad de People Marketing: en 60 minutos el dueño de un negocio que ya vende sabe qué le falta para vender más. Tres preguntas grandes, el dibujo de marketing y ventas como dos trabajos distintos, y un formulario de 4 pasos para reservar.">
+<meta name="description" content="En 60 minutos sabes qué le falta a tu negocio para vender más. Sesión de Claridad con David, por videollamada. USD 97.">
 <link rel="icon" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;600&display=swap">
-<style>
-:root{--bg:#ffffff;--ink:#111111;--mut:#444444;--card:#ffffff;--line:#e6e6e6;--soft:#f8f8f8;
---acc:#ff4419;--acch:#e0330a;--teal:#3f9c8c;--tealt:#256459;--tealsoft:#eef7f5;--hf:'Montserrat',Helvetica,Arial,sans-serif;--bf:'Inter',Helvetica,Arial,sans-serif}
-*{box-sizing:border-box;min-width:0}
-[hidden]{display:none!important}
-html{color-scheme:light}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--bf);overflow-x:clip;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
-h1,h2,h3{font-family:var(--hf);margin:0;letter-spacing:-.02em;line-height:1.08}
-h1{font-weight:800;font-size:clamp(34px,5.4vw,60px)}
-h2{font-weight:800;font-size:clamp(28px,3.6vw,42px)}
-h3{font-weight:700;font-size:19px;line-height:1.3;letter-spacing:-.01em}
-p{margin:0}
-.dot{display:inline-block;width:.2em;height:.2em;border-radius:50%;background:var(--acc);margin-left:.04em}
-.wrap{max-width:1120px;margin:0 auto;padding:0 max(20px,4vw)}
-.sec{padding:clamp(56px,8vw,96px) 0}
-.kick{font-size:14px;font-weight:600;color:var(--tealt);margin-bottom:12px;display:flex;align-items:center;gap:10px}
-.kick:before{content:"";width:22px;height:6px;background:var(--ink);border-radius:2px}
-.lead{font-size:clamp(17px,1.6vw,19px);color:var(--mut);max-width:60ch;margin-top:16px}
-.btn{display:inline-flex;align-items:center;gap:12px;background:var(--acc);color:#fff;font:700 17px/1 var(--hf);padding:16px 16px 16px 26px;border-radius:999px;text-decoration:none;border:0;min-height:52px;transition:background .2s}
-.btn:hover{background:var(--acch)}
-.btn .ar{width:30px;height:30px;border-radius:50%;background:#fff;color:var(--acc);display:grid;place-items:center}
-.btn .ar .ic{width:18px;height:18px}
-.ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
-.micro{font-size:14px;color:var(--mut)}
-.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;justify-content:space-between;align-items:center;height:68px}
-.top img{height:30px;width:auto}
-.top .btn{font-size:15px;padding:10px 18px;min-height:44px}
-.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
-.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px}
-.cardx{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
-.cardx p{color:var(--mut);font-size:16px;margin-top:6px}
-.icb{width:44px;height:44px;border-radius:12px;background:var(--tealsoft);color:var(--tealt);display:grid;place-items:center;margin-bottom:14px}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
-.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:10px 18px;font-size:16px;font-weight:600}
-.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-/* barra 60 min */
-.bar{display:flex;gap:6px;margin-top:36px}
-.bar>div{min-width:0}
-.bar .seg{height:56px;border-radius:12px;display:flex;align-items:center;padding:0 14px;color:#fff;font:700 15px/1 var(--hf);white-space:nowrap;overflow:hidden}
-.bar .lab{margin-top:12px}
-.bar .lab b{display:block;font-family:var(--hf);font-size:16px}
-.bar .lab span{font-size:14px;color:var(--mut);display:block;line-height:1.45}
-@media(max-width:700px){.bar{flex-direction:column}.bar>div{flex:none!important}.bar .seg{height:44px}}
-/* mapa de venta */
-.map{display:flex;align-items:stretch;gap:0;margin-top:32px;flex-wrap:wrap;row-gap:12px}
-.node{flex:1 1 0;min-width:120px;display:flex;flex-direction:column;align-items:center;text-align:center;position:relative;padding:0 4px}
-.node .c{width:56px;height:56px;border-radius:50%;border:2px solid var(--teal);display:grid;place-items:center;color:var(--tealt);background:var(--bg);position:relative;z-index:1}
-.node:not(:last-child):after{content:"";position:absolute;top:28px;left:50%;width:100%;height:2px;background:var(--teal)}
-.node.brk:after{background:repeating-linear-gradient(90deg,var(--acc) 0 8px,transparent 8px 14px)}
-.node.brk .c{border-color:var(--acc);color:var(--acc)}
-.node b{font-family:var(--hf);font-size:15px;margin-top:10px}
-.node small{font-size:13px;color:var(--mut)}
-.node .flag{position:absolute;top:-30px;background:var(--acc);color:#fff;font:700 12px/1 var(--hf);padding:6px 10px;border-radius:999px;white-space:nowrap;z-index:2}
-@media(max-width:700px){.map{flex-direction:column;align-items:flex-start;gap:18px}.node{flex-direction:row;gap:14px;text-align:left;min-width:0}.node:not(:last-child):after{top:56px;left:27px;width:2px;height:18px}.node.brk:after{background:var(--acc)}.node b{margin-top:0}.node .flag{position:static;margin-left:auto}}
-/* ficha */
-.ficha{background:#fff;color:#111;border-radius:20px;padding:26px;box-shadow:0 24px 60px -20px rgba(17,17,17,.35);border:1px solid #e6e6e6;max-width:420px}
-.ficha .hd{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #111;padding-bottom:12px;margin-bottom:12px}
-.ficha .hd b{font:800 19px/1 'Montserrat',Helvetica,sans-serif}
-.ficha .hd i{width:12px;height:12px;border-radius:50%;background:#ff4419}
-.ficha ol{list-style:none;margin:0;padding:0;counter-reset:f}
-.ficha li{counter-increment:f;display:flex;gap:12px;align-items:flex-start;padding:9px 0;border-bottom:1px solid #f2f2f2;font-size:15px;line-height:1.4}
-.ficha li:last-child{border:0}
-.ficha li:before{content:counter(f);flex:none;width:24px;height:24px;border-radius:50%;background:#3f9c8c;color:#fff;font:700 13px/24px Inter,sans-serif;text-align:center}
-.ficha .ft{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:13px;color:#636363}
-.ficha .ft img{width:30px;height:30px;border-radius:50%;object-fit:cover}
-.ej{display:inline-block;font-size:12px;font-weight:600;background:#f2f2f2;color:#444;border-radius:999px;padding:3px 10px}
-/* pasos */
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:24px;margin-top:32px;counter-reset:s}
-.step{position:relative}
-.step .c{width:52px;height:52px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;margin-bottom:14px}
-.step b{font-family:var(--hf);font-size:18px;display:block}
-.step span{color:var(--mut);font-size:15px}
-/* precio */
-.price{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px;align-items:center}
-.big{font:800 clamp(72px,10vw,120px)/.9 var(--hf);letter-spacing:-.04em}
-.big sup{font-size:.28em;vertical-align:top;margin-right:6px;letter-spacing:0}
-.inc{list-style:none;padding:0;margin:20px 0 0}
-.inc li{display:flex;gap:12px;align-items:flex-start;padding:7px 0}
-.inc .ic{color:var(--teal);margin-top:2px}
-.no .ic{color:var(--acc)}
-/* bio */
-.bio{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
-.bio .ph{position:relative}
-.bio .ph img{border-radius:24px;aspect-ratio:4/5;object-fit:cover;width:100%}
-.bio .ph:after{content:"";position:absolute;width:30%;aspect-ratio:1;border-radius:50%;background:var(--acc);right:-6%;bottom:-6%;z-index:-1}
-.bio .ph{z-index:0}
-.bio p{color:var(--mut);margin-top:16px}
-.proof{display:inline-flex;gap:10px;align-items:center;margin-top:18px;font-weight:600;font-size:15px}
-.proof img{width:36px;height:36px;border-radius:50%;object-fit:cover}
-@media(max-width:760px){.bio{grid-template-columns:1fr}.bio .ph{max-width:300px}}
-/* preguntas */
-details{border-bottom:1px solid var(--line);padding:6px 0}
-summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;font:700 18px/1.35 var(--hf);padding:16px 0;min-height:44px}
-summary::-webkit-details-marker{display:none}
-summary:after{content:"+";width:34px;height:34px;flex:none;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:20px}
-details[open] summary:after{content:"–"}
-details p{color:var(--mut);padding:0 0 18px}
-.foot{padding:40px 0;border-top:1px solid var(--line);font-size:15px;color:var(--mut)}
-.foot .wrap{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between}
-.foot img{height:28px;width:auto}
-.foot a{color:inherit}
-.center{text-align:center}.center .lead{margin-left:auto;margin-right:auto}
-.ink{background:#111;color:#fff;--ink:#fff;--mut:#c4c4c4;--line:#2c2c2c;--card:#1b1b1b;--bg:#111;--tealt:#78bdb0;--tealsoft:#18302c}
-.orange{background:#ff4419;color:#fff;--ink:#fff;--mut:#fff;--line:rgba(255,255,255,.35);--teal:#fff;--tealt:#fff}
-.orange .btn{background:#111}.orange .btn .ar{color:#111}
-.softbg{background:var(--soft)}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
-.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:20px}
-.figs div{border-top:2px solid var(--ink);padding-top:14px}.figs b{display:block;font:800 clamp(34px,4vw,48px)/1 var(--hf);letter-spacing:-.03em}.figs span{color:var(--mut);font-size:15px;display:block;margin-top:6px}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600&family=Caveat:wght@600;700&display=swap">
+<link rel="stylesheet" href="css/linea.css?v=1">
 <link rel="stylesheet" href="css/form.css?v=3"><link rel="stylesheet" href="css/fotos.css?v=2">
 </head><body>
-<header class="top"><div class="wrap"><a href="index.html" aria-label="People Marketing, inicio"><img src="assets/logo-people.png" alt="People Marketing" width="67" height="30"></a><button class="btn" type="button" data-open>Quiero mi sesión</button></div></header>
-<section class="sec" style="padding-top:clamp(40px,6vw,80px)"><div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(32px,5vw,64px);align-items:center">
-<div>
-<div class="kick">Creamos contigo tu canal de venta digital</div>
-<h1>En 60 minutos sabes qué está frenando tus ventas y qué hacer primero<span class="dot"></span></h1>
-<p class="lead">Es para dueños de negocio que ya venden, pero dependen de referidos o de sí mismos y no saben qué cambiar para vender por internet. Sales con un plan escrito de tu canal de venta, sin pagar meses de consultoría para descubrirlo.</p>
-<div style="display:flex;flex-wrap:wrap;gap:14px 18px;align-items:center;margin-top:28px">
-<button class="btn" type="button" data-open>Quiero mi sesión <span class="ar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
-<span class="micro">USD 97 · 60 min · videollamada</span></div>
-<div class="proof"><img src="assets/david-sq.jpg" alt="" width="36" height="36"> Con David, que ha vendido cerca de USD 3,5 millones con equipos de venta que entrenó.</div>
-</div>
-<div style="position:relative;display:flex;justify-content:center;padding:20px 0">
-<div style="position:absolute;width:62%;aspect-ratio:1;border-radius:50%;background:var(--tealsoft);right:4%;top:0"></div>
-<div style="position:relative;transform:rotate(-2deg)"><div class="ficha"><div class="hd"><b>Ficha de claridad</b><i></i></div>
-<ol><li>Dónde se frena tu venta, con el dato.</li><li>Meta a 90 días con números.</li><li>De 3 a 5 pasos, en orden.</li><li>Quién ejecuta cada paso.</li><li>Qué no hacer por ahora.</li><li>Plan de tus primeras 4 semanas.</li></ol>
-<div class="ft"><img src="assets/david-sq.jpg" alt="" width="30" height="30">Te llega en 24 horas, por escrito.</div></div><div style="margin-top:12px;text-align:right"><span class="ej">Ejemplo de lo que recibes</span></div></div></div>
-</div></section><section class="sec "><div class="wrap"><h2>Lo que tienes en la cabeza<span class="dot"></span></h2><p class="lead">Si te viste en una o más, esto es para ti.</p>
-<div class="chips"><span class="chip">Todo me llega por referidos</span><span class="chip">Vendo en redes, pero no sé cómo</span><span class="chip">No sé cómo escalarlo</span><span class="chip">Me da miedo pautar</span><span class="chip on">No sé qué estoy haciendo bien</span><span class="chip">Tengo mil ideas y no sé por dónde empezar</span></div></div></section><section class="sec softbg"><div class="wrap"><h2>Tu producto ya se vende. Lo que te falta es un canal que venda todos los meses<span class="dot"></span></h2><div class="grid4" style="margin-top:32px"><div class="cardx"><div class="icb"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></div><h3>Todo te llega por referidos</h3><p>Funciona, pero no sabes cuándo llega el próximo cliente.</p></div><div class="cardx"><div class="icb"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/></svg></div><h3>Vendes en redes, pero no sabes cómo</h3><p>Te compran por Instagram o WhatsApp, pero no sabes por qué ni cómo hacerlo crecer.</p></div><div class="cardx"><div class="icb"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 18h4l12-12h4M2 6h4l4 4M14 14l4 4h4M19 3l3 3-3 3M19 15l3 3-3 3"/></svg></div><h3>Pruebas cosas sueltas</h3><p>Un curso, un anuncio, una agencia… y pierdes plata y tiempo sin saber qué funcionó.</p></div><div class="cardx"><div class="icb"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m16 8-2 6-6 2 2-6z"/></svg></div><h3>No sabes qué cambiar</h3><p>No sabes qué estás haciendo bien, hacia dónde vas ni qué tocar primero.</p></div></div></div></section><section class="sec "><div class="wrap"><h2>No hacer nada también te cuesta<span class="dot"></span></h2><p class="lead">Dentro de un año vas a estar en el mismo lugar, pero más cansado.</p><div class="grid4" style="margin-top:32px"><div class="cardx"><div class="icb"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></div><h3>Sigues esperando que te llamen</h3><p>Si los referidos paran, la venta para. Y no tienes cómo prenderla de nuevo.</p></div><div class="cardx"><div class="icb"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 17.5 3 6V3h3l11.5 11.5M13 19l6-6M16 16l4 4M19 21l2-2"/></svg></div><h3>Otro se queda con tus clientes</h3><p>Mientras lo piensas, tu competencia ya les vende por internet a las personas que te buscaban a ti.</p></div><div class="cardx"><div class="icb"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></div><h3>Cada mes empiezas de cero</h3><p>Sin saber cuánto vas a vender, no puedes contratar, invertir ni descansar tranquilo.</p></div><div class="cardx"><div class="icb"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 15h8M9 9h.01M15 9h.01"/></svg></div><h3>Trabajas más para vender lo mismo</h3><p>Tú sigues siendo el sistema. Si tú paras, todo para.</p></div></div></div></section><section class="sec softbg"><div class="wrap"><div class="kick">Qué pasa en la sesión</div><h2>60 minutos sobre tu negocio real, con tus números<span class="dot"></span></h2>
-<p class="lead">Nada de teoría ni de recetas genéricas. Así se reparte el tiempo:</p><div class="bar"><div style="flex:15"><div class="seg" style="background:#111111">15 min</div><div class="lab"><b>Tus números</b><span>Cuánto vendes, de dónde te llegan y qué has intentado.</span></div></div><div style="flex:20"><div class="seg" style="background:#3f9c8c">20 min</div><div class="lab"><b>Tu mapa de venta</b><span>Dibujamos cómo te compran hoy y dónde se traba tu venta.</span></div></div><div style="flex:10"><div class="seg" style="background:#256459">10 min</div><div class="lab"><b>Semáforo</b><span>Verde, amarillo o rojo en cada parte de tu venta.</span></div></div><div style="flex:15"><div class="seg" style="background:#ff4419">15 min</div><div class="lab"><b>Tu siguiente paso</b><span>Qué hacer primero, quién lo hace y qué no hacer por ahora.</span></div></div></div>
-<h3 style="margin-top:56px">Así se ve tu mapa de venta</h3><p class="micro" style="margin-top:4px">Ejemplo: marcamos el punto exacto donde se pierde la venta.</p><div class="map" style="margin-top:56px"><div class="node"><span class="c"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span><div><b>Te encuentran</b><br><small>redes, referidos</small></div></div><div class="node"><span class="c"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/></svg></span><div><b>Te escriben</b><br><small>WhatsApp, DM</small></div></div><div class="node brk"><span class="flag">Aquí se frena</span><span class="c"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><div><b>Les respondes</b><br><small>precio y dudas</small></div></div><div class="node"><span class="c"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span><div><b>Te compran</b><br><small>pago</small></div></div><div class="node"><span class="c"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></span><div><b>Vuelven</b><br><small>recompra</small></div></div></div></div></section><section class="sec "><div class="wrap"><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(32px,5vw,64px);align-items:center">
-<div><div class="kick">Después de la sesión</div><h2>Sales sabiendo qué hacer el lunes<span class="dot"></span></h2>
-<p class="lead">Sabes dónde se frena tu venta, con el dato. Sabes qué hacer primero, quién lo hace y qué dejar para después. Y lo tienes por escrito en tu Ficha de claridad, para no depender de lo que recuerdes de la llamada.</p></div>
-<div style="display:flex;flex-direction:column;align-items:center;gap:10px"><div class="ficha"><div class="hd"><b>Ficha de claridad</b><i></i></div>
-<ol><li>Dónde se frena tu venta, con el dato.</li><li>Meta a 90 días con números.</li><li>De 3 a 5 pasos, en orden.</li><li>Quién ejecuta cada paso.</li><li>Qué no hacer por ahora.</li><li>Plan de tus primeras 4 semanas.</li></ol>
-<div class="ft"><img src="assets/david-sq.jpg" alt="" width="30" height="30">Te llega en 24 horas, por escrito.</div></div><span class="ej">Ejemplo de ficha</span></div></div></div></section><section class="sec ink"><div class="wrap"><div class="price"><div><div style="font-weight:600;margin-bottom:8px">Inversión</div><div class="big"><sup>USD</sup>97</div>
-<p style="margin-top:14px;max-width:42ch;color:var(--mut)">Dólares estadounidenses. Si después entras al programa de 90 días pagando de contado, se descuenta completo.</p></div>
-<div><ul class="inc"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Sesión 1 a 1 de 60 minutos, por videollamada</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Ficha de claridad escrita en 24 horas</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Se descuenta si entras al programa de contado</span></li></ul>
-<div style="margin-top:24px"><button class="btn" type="button" data-open>Quiero mi sesión <span class="ar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button></div></div></div></div></section><section class="sec "><div class="wrap"><h2>Cuatro pasos y estás dentro<span class="dot"></span></h2><div class="steps"><div class="step"><span class="c"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span><b>Cuéntame de tu negocio</b><span>Un formulario de 2 minutos.</span></div><div class="step"><span class="c"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span><b>Reserva tu cupo</b><span>Pagas USD 97 de forma segura.</span></div><div class="step"><span class="c"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span><b>Elige tu horario</b><span>El día y la hora que te sirvan.</span></div><div class="step"><span class="c"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 8-6 4 6 4V8z"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg></span><b>Sesión y ficha</b><span>60 minutos conmigo y tu plan escrito en 24 horas.</span></div></div></div></section><section class="sec softbg"><div class="wrap"><div class="grid2"><div><h3 style="font-size:24px">Es para ti si</h3><ul class="inc"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Ya vendes y tu producto o servicio funciona.</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Quieres un canal que te traiga clientes todos los meses.</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Quien decide está en la sesión.</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Puedes compartir tus números reales.</span></li></ul></div>
-<div class="no"><h3 style="font-size:24px">No es para ti si</h3><ul class="inc"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Aún no has vendido.</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Buscas una fórmula mágica sin hacer tu parte.</span></li></ul>
-<div class="cardx" style="margin-top:24px"><h3>¿Y después?</h3><p>Si tu negocio califica, al final de la sesión te muestro cómo creamos tu canal contigo en 90 días, con garantía de primera venta. Si todavía no lo necesita, te vas con tu ficha y una guía con los primeros pasos, sin gastar en anuncios antes de tiempo.</p></div></div></div></div></section><section class="sec "><div class="wrap"><div class="bio"><div class="ph dcard" data-anim><span class="dbg"></span><img class="dcut" src="assets/david-sesion-cut.webp" alt="David" width="784" height="1000" loading="lazy"><span class="chip c1"><span><b>+10 años</b><small>en marketing y ventas</small></span></span><span class="chip c2"><span><b>USD 3,5 M</b><small>vendidos con mis equipos</small></span></span></div>
-<div><h2>Hola, soy David<span class="dot"></span></h2><p>Llevo más de 10 años trabajando con equipos de marketing y ventas, y con equipos que entrené he vendido cerca de USD 3,5 millones en Estados Unidos. Hoy veo lo mismo en muchos negocios: tienen un buen producto y venden, pero todo depende de referidos o del dueño.</p>
-<p>Todos hablan de aplicar inteligencia artificial, pero ¿cómo la vas a aplicar si aún no sabes cómo vendes? Por eso primero entendemos cómo te compran, después lo ordenamos y luego lo hacemos crecer. Sin humo y sin sumar herramientas que solo te cargan el día.</p></div></div></div></section><section class="sec ink"><div class="wrap"><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(32px,5vw,64px)">
-<div><h2>Preguntas<span class="dot"></span></h2><p class="lead">¿Otra duda? Escríbeme por WhatsApp y la resolvemos en 10 minutos.</p><div style="margin-top:24px"><a class="btn" href="https://wa.me/573151870356?text=Hola%20David%2C%20tengo%20una%20pregunta%20sobre%20la%20Sesi%C3%B3n%20de%20Claridad" target="_blank" rel="noopener">Escribirme por WhatsApp <span class="ar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div></div><div><details open><summary>¿Me vas a vender algo en la sesión?</summary><p>La sesión vale por sí sola: te llevas tu plan escrito aunque no compres nada. Si tu negocio califica para el programa, en los últimos 15 minutos te lo muestro y tú decides.</p></details><details><summary>¿Cuánto cuesta?</summary><p>USD 97. Si después de la sesión entras al programa de 90 días pagando de contado, ese valor se descuenta.</p></details><details><summary>¿Me garantizas ventas en la sesión?</summary><p>No. La sesión te da claridad y un plan escrito; las ventas dependen de ejecutarlo. El programa de 90 días sí tiene una garantía con condiciones claras, y te la explico si calificas.</p></details><details><summary>¿Qué necesito tener listo?</summary><p>Tus ventas de los últimos 3 meses, de dónde te llegan los clientes y tus precios. Un aproximado sirve.</p></details><details><summary>¿Cómo es la sesión?</summary><p>Por videollamada, 60 minutos, en el horario que elijas después de pagar.</p></details></div></div></div></section><section class="sec center orange" style=""><div class="wrap">
-<h2 style="font-size:clamp(32px,4.6vw,52px)">Empieza por tu Sesión de Claridad<span class="dot" style="background:#111"></span></h2>
-<p class="lead" style="color:inherit">Toma 2 minutos contarme de tu negocio. Después reservas y eliges horario.</p>
-<div style="margin-top:28px"><button class="btn" type="button" data-open style="background:#111">Quiero mi sesión <span class="ar" style="color:#111"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button></div></div></section>
-<section class="sec" id="video-sec" hidden><div class="wrap"><div class="video" id="video"></div></div></section>
-<footer class="foot"><div class="wrap"><img src="assets/logo-people.png" alt="People Marketing" width="63" height="28">
-<span><a href="https://wa.me/573151870356">WhatsApp +57 315 187 0356</a> · <a href="mailto:info@peoplemarketing.us">info@peoplemarketing.us</a> · Tampa, FL</span></div></footer>
+<header><div class="w"><a href="index.html" aria-label="People Marketing, inicio"><img src="assets/logo-people.png" alt="People Marketing" width="67" height="30"></a><button class="cta" type="button" data-open>Quiero mi sesión</button></div></header>
+<div class="hero"><div class="w">
+ <div>
+  <h1>En <span class="su">60 minutos<svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 15C70 5 190 3 296 9 220 9 130 13 78 20"/></svg></span> sabes qué le falta a tu negocio para vender más.</h1>
+  <p class="of">Porque, ¿qué pasa si mañana <mark>nadie te recomienda</mark>?</p>
+  <p>Y en 24 horas tienes tu plan por escrito: qué hacer primero, qué dejar de hacer y quién lo hace.</p>
+  <button class="cta" type="button" data-open>Quiero mi Sesión de Claridad</button>
+  <p class="nota">60 minutos conmigo, por videollamada. USD 97.</p>
+ </div>
+ <div class="foto"><div class="arco"><img src="assets/linea/sentado-sesion.webp" alt="David Muñoz sentado, con los brazos sobre las piernas" width="900" height="1163"></div><div class="dicho hand">¿Cómo vas a aplicar IA si aún no sabes cómo vendes?</div></div>
+</div></div>
+
+<section class="tres" aria-label="Preguntas para ti">
+ <div class="q1"><div class="w"><p class="hand">Si vives de referidos</p><h2>¿Sabes cuánto vas a vender el próximo mes, o te toca esperar a ver quién llama?</h2></div></div>
+ <div class="q2"><div class="w"><p class="hand">Si ya estás en digital</p><h2>Lo que haces en redes, ¿te trae clientes o solo te quita tiempo?</h2></div></div>
+ <div class="q3"><div class="w"><p class="hand">Si sientes que puedes más</p><h2>Sabes que puedes vender más. ¿Hace cuánto te dices lo mismo?</h2><p class="r">Si una de estas te tocó, para eso es la Sesión de Claridad.</p></div></div>
+</section>
+
+<section id="video-sec" hidden><div class="w"><div class="vidw"><div class="video" id="video"></div></div></div></section>
+
+<section class="ruido"><div class="w">
+ <div>
+  <h2>Entonces buscas qué hacer. Y todos te dicen algo distinto.</h2>
+  <div class="voz">
+   <p>¿Cuál de todo eso es para tu producto o servicio?</p>
+   <p>Con todo lo que tienes en el día, ¿a qué hora lo aprendes? ¿O contratas a alguien? ¿A quién?</p>
+  </div>
+ </div>
+ <div class="notas hand"><span>Haz anuncios</span><span>Pon un bot</span><span>Eso con IA es facilísimo</span><span>Publica todos los días</span><span>Te falta un embudo</span><span>Contrata una agencia</span><span>Compra este curso</span><strong>¿Y de todo eso, qué me sirve a mí?</strong></div>
+</div></section>
+
+<section class="curso"><div class="w">
+ <img src="assets/linea/piensa.jpg" alt="David pensando frente al computador">
+ <div>
+  <h2>Entonces compras un curso. Y suena muy bien.</h2>
+  <p>“Monta este sistema”. “Haz esto con IA”. “Yo te enseño, paso a paso”.</p>
+  <p>Y sí, aprendes. Pero montarlo en tu negocio, con tu producto y tus clientes, es otra cosa. Esa parte no te la explican, y aprenderla te puede tomar años.</p>
+  <p class="hand">¿Y las ventas? ¿Cuándo llegan?</p>
+  <p>Yo también podría enseñarte. Pero tú no necesitas otra cosa que aprender. Necesitas que quede funcionando.</p>
+ </div>
+</div></section>
+
+<section class="sis"><div class="w">
+ <h2>Un buen producto no atrae solo. Y atraer todavía no es vender.</h2>
+ <p class="lead">Son dos trabajos distintos, y tu negocio necesita los dos.</p>
+ <div class="dib">
+  <div class="pz"><svg viewBox="0 0 84 84" aria-hidden="true"><path d="M42 10 72 25v34L42 74 12 59V25z" fill="#fff"/><path d="M42 40 72 25v34L42 74z" fill="#cfcfcf"/><path d="M12 25l30 15 30-15" fill="none" stroke="#111" stroke-width="2"/><path d="M27 17.500l30 15v11" fill="none" stroke="#ff4419" stroke-width="5"/></svg><b>Tu producto o servicio</b><p>Ya es bueno. Pero hay gente que no sabe que existe.</p></div>
+  <div class="fl"></div>
+  <div class="caja mk"><svg viewBox="0 0 240 112" aria-hidden="true"><g><circle cx="18" cy="20" r="7" fill="#3f7f73"/><circle cx="46" cy="12" r="7" fill="#3f7f73"/><circle cx="76" cy="22" r="7" fill="#3f7f73"/><circle cx="104" cy="30" r="7" fill="#3f7f73"/><circle cx="14" cy="50" r="7" fill="#3f7f73"/><circle cx="40" cy="42" r="7" fill="#3f7f73"/><circle cx="68" cy="52" r="7" fill="#ff4419"/><circle cx="98" cy="58" r="7" fill="#3f7f73"/><circle cx="22" cy="80" r="7" fill="#3f7f73"/><circle cx="50" cy="74" r="7" fill="#3f7f73"/><circle cx="78" cy="84" r="7" fill="#3f7f73"/><circle cx="104" cy="84" r="7" fill="#3f7f73"/><circle cx="36" cy="102" r="7" fill="#3f7f73"/><circle cx="66" cy="104" r="7" fill="#3f7f73"/><circle cx="130" cy="46" r="7" fill="#ff4419"/><circle cx="134" cy="68" r="7" fill="#3f7f73"/><circle cx="158" cy="57" r="7" fill="#ff4419"/></g><path d="M112 6c34 10 50 34 74 42M112 106c34-10 50-34 74-42" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round"/><circle cx="210" cy="56" r="13" fill="#ff4419" stroke="#111" stroke-width="3"/></svg><b>Marketing</b><p>Hace que la gente correcta te conozca y se interese.</p></div>
+  <div class="fl"></div>
+  <div class="pz"><svg viewBox="0 0 84 84" aria-hidden="true"><circle cx="42" cy="28" r="16" fill="#ff4419"/><path d="M12 76c0-18 13-28 30-28s30 10 30 28z" fill="#ff4419"/><path d="M58 6h20v14H67l-6 6v-6h-3z" fill="#fff"/></svg><b>Alguien interesado</b><p>Te escribió. Todavía no te ha comprado.</p></div>
+  <div class="fl"></div>
+  <div class="caja vt"><svg viewBox="0 0 240 112" aria-hidden="true"><path d="M22 14h92a10 10 0 0 1 10 10v30a10 10 0 0 1-10 10H50L34 78V64H22a10 10 0 0 1-10-10V24a10 10 0 0 1 10-10z" fill="#fff" stroke="#111" stroke-width="3"/><path d="M30 32h72M30 46h46" stroke="#111" stroke-width="3" stroke-linecap="round"/><path d="M136 44h82a10 10 0 0 1 10 10v26a10 10 0 0 1-10 10h-8v14L194 90h-58a10 10 0 0 1-10-10V54a10 10 0 0 1 10-10z" fill="#111"/><path d="m160 67 12 12 24-24" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Ventas</b><p>Hace que esa persona confíe, se decida y te compre.</p></div>
+  <div class="fl"></div>
+  <div class="pz"><svg viewBox="0 0 84 84" aria-hidden="true"><ellipse cx="42" cy="64" rx="28" ry="10" fill="#b98900"/><ellipse cx="42" cy="57" rx="28" ry="10" fill="#ffd45c"/><ellipse cx="42" cy="48" rx="28" ry="10" fill="#b98900"/><ellipse cx="42" cy="41" rx="28" ry="10" fill="#ffd45c"/><ellipse cx="42" cy="32" rx="28" ry="10" fill="#b98900"/><ellipse cx="42" cy="25" rx="28" ry="10" fill="#ffd45c"/></svg><b>Una venta</b><p>Y sabes de dónde salió, para repetirla.</p></div>
+ </div>
+ <div class="ojo">
+  <div><p class="hand">¿Tu producto es bueno y aun así no llega gente nueva?</p><p>Es normal. El producto solo no atrae. Para eso está el marketing.</p></div>
+  <div><p class="hand">¿Ya haces publicidad y te escriben? ¿Y cuántos te compran?</p><p>Que te escriban no es la meta. Ahí apenas empieza la venta.</p></div>
+ </div>
+</div></section>
+
+<section><div class="w">
+ <div class="ses"><img src="assets/linea/sesion.jpg" alt="David explicando en una videollamada"><div>
+  <h2>En la Sesión de Claridad sales con tu mapa.</h2>
+  <p>Miramos tu negocio con tus números y te digo tres cosas:</p>
+  <ul><li>Qué le sirve a tu negocio.</li><li>Qué puedes dejar de hacer.</li><li>Qué va primero, paso a paso.</li></ul>
+  <p>Te llega por escrito en 24 horas y es tuyo, sigas conmigo o no.</p>
+  <button class="cta" type="button" data-open>Quiero mi mapa</button>
+  <p class="nota">60 minutos por videollamada. USD 97.</p></div></div>
+ <p class="desp"><b>¿Y quién lo hace después?</b> Si tu negocio califica, nosotros. Eso lo hablamos al final de la sesión, cuando ya tengas claro qué necesitas.</p>
+</div></section>
+
+
+<section class="gris"><div class="w">
+ <h2>Así de simple es.</h2>
+ <ol class="pas"><li><b>Me cuentas de tu negocio</b><span>Un formulario de 2 minutos.</span></li><li><b>Reservas tu cupo</b><span>Pagas USD 97 de forma segura.</span></li><li><b>Eliges tu horario</b><span>El día y la hora que te sirvan.</span></li><li><b>Hablamos 60 minutos</b><span>Y en 24 horas tienes tu plan por escrito.</span></li></ol>
+</div></section>
+
+<section><div class="w quien">
+ <div><h2>Es para ti si…</h2><ul class="chk"><li>Ya vendes, y tu producto o servicio es bueno.</li><li>Quieres que lleguen clientes nuevos sin esperar a que te recomienden.</li><li>Puedes mostrarme tus números, aunque sean aproximados.</li><li>Quien decide en el negocio va a estar en la sesión.</li></ul></div>
+ <div><h2>No es para ti si…</h2><ul class="chk no"><li>Todavía no has hecho tus primeras ventas.</li><li>Buscas una fórmula mágica sin hacer tu parte.</li></ul></div>
+</div></section>
+
+<section class="yo"><div class="w">
+ <div class="tx">
+  <h2>Soy David. Esto es lo que veo todos los días.</h2>
+  <p>Dueños que copian lo que hace otro y después se preguntan: “¿por qué a él le funciona y a mí no?”.</p>
+  <p>Porque eso es de otro. Tú tienes tu producto, tu gente y tu forma de vender, y para eso no hay curso.</p>
+  <p>Llevo más de 10 años trabajando con equipos de marketing y ventas. Primero entiendo cómo te compran. Después lo ordenamos. Y ahí sí lo hacemos crecer.</p>
+ </div>
+ <div class="panel"><div class="fondo"><i></i></div><img src="assets/linea/sentado-bio.webp" alt="David Muñoz sentado, con los brazos cruzados"></div>
+</div></section>
+
+
+<section class="faq"><div class="w">
+ <div><h2>Lo que me preguntan antes de reservar.</h2><p class="sub">¿Tienes otra duda? Escríbeme y la resolvemos.</p><a class="cta wa" href="https://wa.me/573151870356?text=Hola%20David%2C%20tengo%20una%20pregunta%20sobre%20la%20Sesi%C3%B3n%20de%20Claridad" target="_blank" rel="noopener">Escribirme por WhatsApp</a></div>
+ <div>
+  <details open><summary>¿Me vas a vender algo en la sesión?</summary><p>La sesión vale por sí sola: el plan es tuyo aunque no compres nada más. Si tu negocio califica para que lo hagamos nosotros, al final te cuento cómo y tú decides.</p></details>
+  <details><summary>¿Y si no sé mis números?</summary><p>Trae lo que tengas: lo que vendiste en los últimos 3 meses, de dónde llegaron esos clientes y tus precios. Un aproximado sirve. Y si no sabes alguno, eso también nos dice algo.</p></details>
+  <details><summary>¿Me garantizas ventas con la sesión?</summary><p>No. La sesión te da claridad y un plan por escrito. Las ventas llegan cuando ese plan se hace.</p></details>
+  <details><summary>¿Cuánto cuesta?</summary><p>USD 97. Si después trabajamos juntos y pagas de contado, ese valor se descuenta.</p></details>
+  <details><summary>¿Cómo es la sesión?</summary><p>Por videollamada, 60 minutos, tú y yo. Eliges el horario apenas pagas.</p></details>
+ </div>
+</div></section>
+
+<section class="fin gris"><div class="w">
+ <h2>Dentro de un año, ¿quieres estar haciéndote las mismas preguntas?</h2>
+ <p>Trae tus números, aunque sean aproximados. En 60 minutos las respondemos juntos.</p>
+ <button class="cta" type="button" data-open>Quiero mi Sesión de Claridad</button>
+</div></section>
+<footer><div class="w"><img src="assets/logo-people.png" alt="People Marketing" width="58" height="26"><span><a href="https://wa.me/573151870356">WhatsApp +57 315 187 0356</a> · <a href="mailto:info@peoplemarketing.us">info@peoplemarketing.us</a> · Tampa, FL</span></div></footer>
 
 <div class="scrim" id="scrim" role="dialog" aria-modal="true" aria-labelledby="mt">
 <form class="modal" id="form" novalidate>
@@ -261,6 +226,7 @@ details p{color:var(--mut);padding:0 0 18px}
 </form>
 </div>
 
+
 <script src="js/video.js?v=3"></script>
 <script>
 {
@@ -278,7 +244,7 @@ const scrim = $('#scrim'), form = $('#form'), nav = $('#nav'), back = $('#back')
 const steps = ['1', '2', '3', '4'];
 let cur = 0, lastFocus = null;
 
-if (VideoSlot($('#video'), CONFIG.VIDEO_URL, { title: 'Te lo explico en un minuto', sub: 'David · 1 min', thumb: 'assets/video-sesion.jpg' })) $('#video-sec').hidden = false;
+if (VideoSlot($('#video'), CONFIG.VIDEO_URL, { title: 'Te lo explico en un minuto', sub: 'David · 1 min', thumb: 'assets/linea/video-sesion.jpg' })) $('#video-sec').hidden = false;
 $('#pay').href = CONFIG.HOTMART_URL || '#';
 
 $$('input[name=pautahoy]').forEach(r => r.addEventListener('change', () => {
@@ -345,9 +311,8 @@ next.addEventListener('click', () => {
 });
 back.addEventListener('click', () => { if (cur > 0) { cur--; show(steps[cur]); } });
 form.addEventListener('submit', e => e.preventDefault());
-form.addEventListener('change', e => { const f = e.target.closest('.f'); if (f) f.classList.remove('bad'); });
+['input', 'change'].forEach(t => form.addEventListener(t, e => { const f = e.target.closest('.f'); if (f) f.classList.remove('bad'); }));
 }
 </script>
-<script src="js/fotos.js?v=1" defer></script>
 </body>
 </html>
