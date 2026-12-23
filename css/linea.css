@@ -201,7 +201,7 @@ details p{padding:0 0 20px;color:#333;max-width:40em}
 .regalo svg{position:absolute;left:20px;top:26px;width:82px}
 .regalo .hand{color:#ffd45c;font-size:28px}.regalo b{font:800 23px/1.2 Montserrat,sans-serif;display:block;margin-top:4px}.regalo p{margin:8px 0 0;color:#ddd}
 .pre{font:800 clamp(52px,6vw,76px)/1 Montserrat,sans-serif;letter-spacing:-.04em;margin:4px 0 0!important}.pre small{font-size:.28em;letter-spacing:0;margin-right:7px;vertical-align:1.6em}.pre i{font-style:normal;font-size:.5em;letter-spacing:0}
-.cta-n{list-style:none;padding:0;margin-top:20px;font-size:16px}.cta-n li{display:flex;justify-content:space-between;gap:18px;padding:9px 0;border-top:1px solid #e2e0da}.cta-n b{white-space:nowrap}.cta-n .t{border-top:3px solid #111;font-weight:700}
+.cta-n{list-style:none;padding:0;margin-top:20px;font-size:16px}.cta-n li{display:flex;justify-content:space-between;gap:18px;padding:9px 0;border-top:1px solid #e2e0da}.cta-n b{white-space:nowrap;flex:none}.cta-n .t{border-top:3px solid #111;font-weight:700}
 .noinc{display:grid;grid-template-columns:1fr 1fr;gap:38px clamp(28px,5vw,70px);margin-top:36px}.noinc h3{border-bottom:3px solid #111;padding-bottom:12px;margin-bottom:16px}
 .acl{margin-top:38px;background:#dff0ec;border-radius:22px;padding:22px 26px;font-size:18px}
 .cdw{margin-top:20px}.cd{display:flex;gap:8px;margin-top:10px}.cd div{background:#fff;border-radius:12px;padding:10px 12px;text-align:center;min-width:64px}.cd b{font:800 24px/1 Montserrat,sans-serif;display:block}.cd small{font-size:13px;color:#555}
