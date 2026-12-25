@@ -81,9 +81,7 @@
 
 <section id="precio" style="background:#a9d8ce"><div class="w">
  <h2>Tu inversión.</h2>
- <p class="sub" style="color:#111">Abro solo 3 cupos de fundador. A cambio, me das tu testimonio si el programa te funciona.</p>
- <div class="cdw" id="cd" hidden><span>Tu cupo de fundador vence en</span><div class="cd"><div><b id="cdd">0</b><small>días</small></div><div><b id="cdh">00</b><small>horas</small></div><div><b id="cdm">00</b><small>min</small></div><div><b id="cds">00</b><small>seg</small></div></div></div>
- <div class="cdw" id="cdx" hidden><p><b>Tu cupo de fundador ya venció.</b></p><p style="margin-top:14px"><a class="cta" id="cdwa" href="#" target="_blank" rel="noopener">Pregúntame si queda alguno</a></p></div>
+ <p class="sub" style="color:#111">Elige cómo quieres pagar.</p>
  <div class="pl" id="plans">
   <div><h3>De contado</h3><p class="pre"><small>USD</small>1.997</p>
    <ul class="cta-n"><li><span>El programa</span><b>USD 2.391</b></li><li><span>Lo que ya pagaste por tu Sesión de Claridad</span><b>− USD 97</b></li><li><span>Descuento por pagar de contado</span><b>− USD 297</b></li><li class="t"><span>Pagas hoy</span><b>USD 1.997</b></li></ul>
@@ -116,7 +114,7 @@ const CONFIG = {
   PAGO_CUOTAS: "https://whop.com/checkout/plan_grLxVQJdMyBdI",   // Link de Whop: 3 pagos de USD 797
   VIDEO_URL: ""      // Link embebible de YouTube con testimonios (vacío = se oculta)
 };
-/* Personaliza el saludo agregando ?n=Nombre al link. Ej: programa-90.html?n=Laura&hasta=2026-12-20 */
+/* Personaliza el saludo agregando ?n=Nombre al link. Ej: programa-90.html?n=Laura */
 const n = new URLSearchParams(location.search).get('n');
 if (n) { const h = document.getElementById('holan'); h.querySelector('b').textContent = n.slice(0, 40); h.hidden = false; document.getElementById('hola').style.display = 'none'; document.title = n.slice(0, 40) + ', tu plan de 90 días · People Marketing'; }
 const wa = 'https://wa.me/573151870356?text=' + encodeURIComponent('Hola David, tengo una pregunta sobre el programa de 90 días');
@@ -124,30 +122,6 @@ document.getElementById('wa').href = wa;
 document.getElementById('pay1').href = CONFIG.PAGO_CONTADO || wa;
 document.getElementById('pay2').href = CONFIG.PAGO_CUOTAS || wa;
 if (CONFIG.VIDEO_URL && VideoSlot(document.getElementById('video'), CONFIG.VIDEO_URL, { title: 'Así trabajamos', sub: 'Testimonios de clientes' })) document.getElementById('casos').hidden = false;
-
-/* Contador real: agrega &hasta=AAAA-MM-DD (o AAAA-MM-DDTHH:MM) al link con la fecha en que vence su cupo */
-const hasta = new URLSearchParams(location.search).get('hasta');
-const fin = hasta && /^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2})?$/.test(hasta) ? new Date(hasta.length === 10 ? hasta + 'T23:59:59' : hasta + ':00') : null;
-if (fin && !isNaN(fin)) {
-  const cd = document.getElementById('cd'), pad = x => String(x).padStart(2, '0');
-  const tick = () => {
-    const ms = fin - Date.now();
-    if (ms <= 0) {
-      cd.hidden = true; document.getElementById('plans').hidden = true;
-      document.getElementById('cdx').hidden = false;
-      document.getElementById('cdwa').href = 'https://wa.me/573151870356?text=' + encodeURIComponent('Hola David, vi que venció mi cupo de fundador. ¿Queda alguno?');
-      return;
-    }
-    cd.hidden = false;
-    const t = Math.floor(ms / 1000);
-    document.getElementById('cdd').textContent = Math.floor(t / 86400);
-    document.getElementById('cdh').textContent = pad(Math.floor(t % 86400 / 3600));
-    document.getElementById('cdm').textContent = pad(Math.floor(t % 3600 / 60));
-    document.getElementById('cds').textContent = pad(t % 60);
-    setTimeout(tick, 1000);
-  };
-  tick();
-}
 }
 </script>
 </body>
