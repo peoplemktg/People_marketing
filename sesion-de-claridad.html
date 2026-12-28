@@ -136,7 +136,6 @@
 <div class="f"><label for="whatsapp">WhatsApp, con código de país</label><input id="whatsapp" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="+57 300 000 0000" required><p class="err">Escribe un número válido.</p></div>
 <div class="f"><label for="email">Correo</label><input id="email" name="email" type="email" autocomplete="email" required><p class="err">Revisa el formato del correo.</p></div>
 <div class="f"><label for="pais">País</label><input id="pais" name="pais" autocomplete="country-name" required><p class="err">Escribe tu país.</p></div>
-<div class="f"><label for="ciudad">Ciudad</label><input id="ciudad" name="ciudad" autocomplete="address-level2" required><p class="err">Escribe tu ciudad.</p></div>
 </div>
 </div>
 
@@ -150,12 +149,20 @@
 <label class="opt"><input type="radio" name="antiguedad" value="1-3">1 a 3 años</label>
 <label class="opt"><input type="radio" name="antiguedad" value="mas-3">Más de 3 años</label>
 </div></fieldset><p class="err">Elige una opción.</p></div>
-<div class="f"><fieldset><legend>¿Cuánto vende al mes, más o menos? <small>Cifras en dólares (USD)</small></legend><div class="opts">
+<div class="f"><fieldset><legend>¿Cuántos dólares vende al mes, más o menos? <small>Si vendes en otra moneda, pásalo a dólares (USD)</small></legend><div class="opts">
 <label class="opt"><input type="radio" name="ventas" value="aun-no">Todavía no vendo</label>
 <label class="opt" data-lv="$"><input type="radio" name="ventas" value="<1000">Menos de USD 1.000</label>
 <label class="opt" data-lv="$$"><input type="radio" name="ventas" value="1000-5000">USD 1.000 a 5.000</label>
 <label class="opt" data-lv="$$$"><input type="radio" name="ventas" value="5000-15000">USD 5.000 a 15.000</label>
-<label class="opt" data-lv="$$$$"><input type="radio" name="ventas" value=">15000">Más de USD 15.000</label>
+<label class="opt" data-lv="$$$$"><input type="radio" name="ventas" value="15000-50000">USD 15.000 a 50.000</label>
+<label class="opt" data-lv="$$$$$"><input type="radio" name="ventas" value=">50000">Más de USD 50.000</label>
+</div></fieldset><p class="err">Elige una opción.</p></div>
+<div class="f"><fieldset><legend>¿Cuántos clientes más podrías atender al mes sin contratar a nadie?</legend><div class="opts">
+<label class="opt"><input type="radio" name="capacidad" value="Ninguno, estoy al tope">Ninguno, estoy al tope</label>
+<label class="opt"><input type="radio" name="capacidad" value="1 a 5 más">1 a 5 más</label>
+<label class="opt"><input type="radio" name="capacidad" value="6 a 20 más">6 a 20 más</label>
+<label class="opt"><input type="radio" name="capacidad" value="Más de 20">Más de 20</label>
+<label class="opt"><input type="radio" name="capacidad" value="No sé">No sé</label>
 </div></fieldset><p class="err">Elige una opción.</p></div>
 <div class="f"><fieldset><legend>¿Por dónde te compran hoy? <small>Elige todas las que apliquen</small></legend><div class="opts pills">
 <label class="opt chk"><input type="checkbox" name="canal" value="fisico">Tienda u oficina</label>
@@ -191,12 +198,13 @@
 <label class="opt"><input type="radio" name="pautahoy" value="si">Sí, ya pauto</label>
 <label class="opt"><input type="radio" name="pautahoy" value="no">No, todavía no</label>
 </div></fieldset><p class="err">Elige una opción.</p></div>
-<div class="f" id="fpauta" hidden><fieldset><legend id="lpauta">¿Cuánto inviertes al mes en anuncios? <small>Cifras en dólares (USD)</small></legend><div class="opts">
+<div class="f" id="fpauta" hidden><fieldset><legend id="lpauta">¿Cuántos dólares inviertes al mes en anuncios? <small>Si pagas en otra moneda, pásalo a dólares (USD)</small></legend><div class="opts">
 <label class="opt" data-lv="$"><input type="radio" name="pauta" value="menos de USD 500">Menos de USD 500</label>
 <label class="opt" data-lv="$$"><input type="radio" name="pauta" value="USD 500 a 2.000">USD 500 a 2.000</label>
 <label class="opt" data-lv="$$$"><input type="radio" name="pauta" value="USD 2.000 a 5.000">USD 2.000 a 5.000</label>
 <label class="opt" data-lv="$$$$"><input type="radio" name="pauta" value="USD 5.000 a 10.000">USD 5.000 a 10.000</label>
 <label class="opt" data-lv="$$$$$"><input type="radio" name="pauta" value="más de USD 10.000">Más de USD 10.000</label>
+<label class="opt" id="nosepauta" hidden><input type="radio" name="pauta" value="no sabe cuánto">No sé cuánto invertir</label>
 </div></fieldset><p class="err">Elige una opción.</p></div>
 <div class="f"><fieldset><legend>¿Quién decide en el negocio?</legend><div class="opts">
 <label class="opt"><input type="radio" name="decide" value="yo">Yo</label>
@@ -252,7 +260,9 @@ $('#pay').href = CONFIG.HOTMART_URL || '#';
 $$('input[name=pautahoy]').forEach(r => r.addEventListener('change', () => {
   const si = r.value === 'si';
   $('#fpauta').hidden = false;
-  $('#lpauta').firstChild.textContent = si ? '¿Cuánto inviertes al mes en anuncios? ' : '¿Cuánto estarías dispuesto a invertir al mes en anuncios? ';
+  $('#lpauta').firstChild.textContent = si ? '¿Cuántos dólares inviertes al mes en anuncios? ' : '¿Cuántos dólares estarías dispuesto a invertir al mes en anuncios? ';
+  $('#nosepauta').hidden = si;
+  if (si) $('#nosepauta input').checked = false;
 }));
 function show(name) {
   $$('[data-step]').forEach(d => d.hidden = d.dataset.step !== name);
