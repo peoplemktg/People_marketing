@@ -330,3 +330,5 @@ body>header:has(+.imp){position:absolute;z-index:5;left:0;right:0;top:0}
  .yo .bloque{top:20%;left:-50vw;clip-path:polygon(0 80px,100% 0,100% 100%,0 100%)}
  .yo .yo-img{width:100%;margin:0 0 -20px}
 }
+/* pantallas medianas: el nombre y la frase no se salen por la derecha */
+@media(min-width:861px) and (max-width:1250px){.imp .firma{right:0}.imp .dicho{right:0}}
