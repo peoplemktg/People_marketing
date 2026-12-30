@@ -1,5 +1,5 @@
 /* Estilos del formulario de 4 pasos (copiados de site.css, solo dentro de .scrim) */
-.scrim{color-scheme:dark;--bg:#0c0c0c;--line:#262626;--ink:#0c0c0c;--w:#fff;--mut:#a3a3a3;--orange:#ff4419;--orange-h:#ff6a42;--red:#ff6b5e;--sans:'Inter','Helvetica Neue',Helvetica,Arial,sans-serif;--disp:'Montserrat','Helvetica Neue',Helvetica,Arial,sans-serif;--mono:ui-monospace,Menlo,monospace;--ease:cubic-bezier(.2,.7,.2,1);--r:28px;font:17px/1.55 var(--sans)}
+.scrim{color-scheme:dark;--bg:#0c0c0c;--line:#262626;--ink:#0c0c0c;--w:#fff;--mut:#a3a3a3;--orange:#ff4419;--orange-h:#ff6a42;--red:#ff6b5e;--sans:'Inter','Helvetica Neue',Helvetica,Arial,sans-serif;--disp:'Archivo','Helvetica Neue',Helvetica,Arial,sans-serif;--mono:ui-monospace,Menlo,monospace;--ease:cubic-bezier(.2,.7,.2,1);--r:28px;font:17px/1.55 var(--sans)}
 .scrim .ico{width:20px;height:20px;flex:none;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .scrim .modal h3,.scrim .btn{font-family:var(--disp)}
 .scrim .btn{--x:0px;--y:0px;position:relative;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:60px;padding:0 30px;border-radius:999px;border:0;background:var(--orange);color:#fff;font:800 17px/1.2 var(--sans);text-decoration:none;cursor:pointer;transform:translate(var(--x),var(--y));transition:transform .25s var(--ease),background .2s,box-shadow .3s}
@@ -85,7 +85,7 @@
 .vposter .vplay{position:absolute;left:clamp(18px,3vw,36px);top:clamp(18px,3vw,36px);width:clamp(56px,8vw,88px);aspect-ratio:1;border-radius:50%;border:0;background:#ff4419;display:grid;place-items:center;cursor:pointer;box-shadow:0 0 0 10px rgba(255,68,25,.25)}
 .vposter .vplay svg{width:42%;fill:#fff;margin-left:8%}
 .vposter .vlab{position:absolute;left:clamp(18px,3vw,36px);bottom:clamp(16px,3vw,32px);display:flex;flex-direction:column;gap:6px}
-.vposter .vlab b{font:800 clamp(18px,3vw,34px)/1.1 Montserrat,Helvetica,Arial,sans-serif;max-width:12em}
+.vposter .vlab b{font:800 semi-expanded clamp(18px,3vw,34px)/1.1 Archivo,Helvetica,Arial,sans-serif;max-width:12em}
 .vposter .vlab small{font:500 13px Inter,Helvetica,Arial,sans-serif;color:#ddd}
 .vposter .vsoon{position:absolute;right:12px;top:12px;font:500 11px Inter,Helvetica,Arial,sans-serif;background:rgba(0,0,0,.6);border:1px solid #444;border-radius:999px;padding:6px 10px;color:#ddd}
 .vid iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:20px}
