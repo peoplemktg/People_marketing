@@ -6,7 +6,7 @@
 .dcard .dbg:after{content:"";position:absolute;width:72%;aspect-ratio:1;border-radius:50%;background:#ff4419;left:14%;top:6%}
 .dcard img.dcut.dcut{position:absolute;left:50%;bottom:0;width:auto;height:108%;max-width:none;aspect-ratio:auto;border-radius:0 0 28px 28px;object-fit:contain;transform:translateX(-50%);z-index:-1;
   -webkit-mask-image:linear-gradient(#000 92%,transparent);mask-image:linear-gradient(#000 92%,transparent)}
-.dcard .chip{position:absolute;display:flex;align-items:center;gap:8px;background:#fff;color:#111;border-radius:14px;padding:10px 14px;font:700 13px/1.2 Montserrat,Helvetica,Arial,sans-serif;box-shadow:0 14px 30px -14px rgba(17,17,17,.45);white-space:nowrap}
+.dcard .chip{position:absolute;display:flex;align-items:center;gap:8px;background:#fff;color:#111;border-radius:14px;padding:10px 14px;font:700 semi-expanded 13px/1.2 Archivo,Helvetica,Arial,sans-serif;box-shadow:0 14px 30px -14px rgba(17,17,17,.45);white-space:nowrap}
 .dcard .chip b{display:block;font-size:20px;color:#ff4419;line-height:1}
 .dcard .chip small{display:block;font:500 12px Inter,Helvetica,Arial,sans-serif;color:#555}
 .dcard .c1{left:-6%;top:44%}
