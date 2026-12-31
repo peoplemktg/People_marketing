@@ -343,3 +343,7 @@ body>header:has(+.imp){position:absolute;z-index:5;left:0;right:0;top:0}
 .c2.tab>img:first-child{object-position:50% 50%}
 @media(max-width:860px){.c2.tab{aspect-ratio:1.11/1;clip-path:polygon(0 0,100% 0,100% 94%,0 100%)}}
 @media(max-width:700px){.c3.tab{aspect-ratio:1/1}}
+/* la foto siempre llena su marco; sin luz encima cuando cae sobre la piel */
+.corte>img:first-child{max-width:none!important}
+.corte.limpia:after{content:none}
+.c2.tab .luz{opacity:.35}
