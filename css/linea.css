@@ -345,5 +345,8 @@ body>header:has(+.imp){position:absolute;z-index:5;left:0;right:0;top:0}
 @media(max-width:700px){.c3.tab{aspect-ratio:1/1}}
 /* la foto siempre llena su marco; sin luz encima cuando cae sobre la piel */
 .corte>img:first-child{max-width:none!important}
-.corte.limpia:after{content:none}
+/* la cabeza sale del marco: la forma ya viene en la imagen */
+.corte.sale{aspect-ratio:1200/1270;clip-path:none;overflow:visible;background:none}
+.corte.sale:after{content:none}
+.corte.sale>img:first-child{aspect-ratio:auto;object-fit:contain;border-radius:0}
 .c2.tab .luz{opacity:.35}
